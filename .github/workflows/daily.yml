@@ -14,8 +14,6 @@ name: Daily F&O screener
 8
 on:
 9
-
-
   schedule:
 10
     # GitHub uses UTC. IST = UTC + 5:30
@@ -36,6 +34,8 @@ permissions:
 18
 concurrency:
 19
+
+
   group: daily-screener
 20
   cancel-in-progress: false
