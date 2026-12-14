@@ -40,6 +40,10 @@ jobs:
       - name: Run screener
         run: python fno_screener.py
 
+      - name: Collect macro data
+        run: python macro_data.py
+        continue-on-error: true
+
       - name: Save results to the repository
         run: |
           git config user.name  "fno-bot"
