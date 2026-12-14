@@ -1,0 +1,53 @@
+# STEP 2 - Runs the F&O screener automatically every weekday evening
+# and saves the results (fno.db + data/*.csv) back into the repository.
+#
+# Put this file at:  .github/workflows/daily.yml
+
+name: Daily F&O screener
+
+on:
+  schedule:
+    # GitHub uses UTC. IST = UTC + 5:30
+    - cron: "7 15 * * 1-5"   # 8:37 pm IST, Mon-Fri  (main run)
+    - cron: "7 17 * * 1-5"   # 10:37 pm IST, Mon-Fri (backup, in case NSE published late)
+  workflow_dispatch:          # adds a "Run workflow" button for manual runs
+
+permissions:
+  contents: write             # lets the job save results back to the repo
+
+concurrency:
+  group: daily-screener
+  cancel-in-progress: false
+
+jobs:
+  screener:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Get the code and data
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install packages
+        run: pip install -r requirements.txt
+
+      - name: Run screener
+        run: python fno_screener.py
+
+      - name: Save results to the repository
+        run: |
+          git config user.name  "fno-bot"
+          git config user.email "fno-bot@users.noreply.github.com"
+          git add fno.db data/
+          if git diff --cached --quiet; then
+            echo "No new data to save."
+          else
+            git commit -m "Screener data $(date -u +%Y-%m-%d)"
+            git push
+          fi
