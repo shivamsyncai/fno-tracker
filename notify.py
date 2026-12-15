@@ -142,6 +142,12 @@ def build_digest(packet, statuses):
             L.append(f"• {sym}: {view} ({conf}) — {head} [invalid: {inv}]")
         L.append("")
 
+    # weekly scorecard every Friday
+    import datetime as _dt
+    sc = DATA_DIR / "scorecard_summary.txt"
+    if sc.exists() and _dt.date.fromisoformat(d).weekday() == 4:
+        L += ["📋 Weekly scorecard"] + [f"• {x}" for x in sc.read_text().splitlines()] + [""]
+
     if packet.get("ban_list"):
         L += [f"🚫 F&O ban: {', '.join(packet['ban_list'])}", ""]
     L.append("Research notes from your own system — not investment advice.")
@@ -197,6 +203,10 @@ def main():
     report = DATA_DIR / f"theses_{packet['date']}.md"
     if report.exists():
         send_file(token, chat, report, caption="Full theses report")
+    import datetime as _dt
+    sc_full = DATA_DIR / "scorecard.md"
+    if sc_full.exists() and _dt.date.fromisoformat(packet["date"]).weekday() == 4:
+        send_file(token, chat, sc_full, caption="Weekly scorecard")
     SENT_FILE.write_text(packet["date"])
     print(f"Digest for {packet['date']} sent.")
 
