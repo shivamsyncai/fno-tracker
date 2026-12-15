@@ -1,19 +1,21 @@
-# STEP 2 - Runs the F&O screener automatically every weekday evening
-# and saves the results (fno.db + data/*.csv) back into the repository.
-#
+# Daily F&O pipeline - runs every weekday evening (IST)
 # Put this file at:  .github/workflows/daily.yml
+#
+# Steps: F&O screener -> macro data -> scorer/shortlist ->
+#        Claude Code (optional, your Claude subscription) writes theses ->
+#        Telegram digest -> save everything to the repo
 
 name: Daily F&O screener
 
 on:
   schedule:
-    # GitHub uses UTC. IST = UTC + 5:30
-    - cron: "7 15 * * 1-5"   # 8:37 pm IST, Mon-Fri  (main run)
-    - cron: "7 17 * * 1-5"   # 10:37 pm IST, Mon-Fri (backup, in case NSE published late)
-  workflow_dispatch:          # adds a "Run workflow" button for manual runs
+    - cron: "7 15 * * 1-5"   # 8:37 pm IST, Mon-Fri
+    - cron: "7 17 * * 1-5"   # 10:37 pm IST, backup run
+  workflow_dispatch:
 
 permissions:
-  contents: write             # lets the job save results back to the repo
+  contents: write     # save results back to the repo
+  id-token: write     # needed by the Claude Code action to sign in as the Claude GitHub App
 
 concurrency:
   group: daily-screener
@@ -22,7 +24,7 @@ concurrency:
 jobs:
   screener:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 45
 
     steps:
       - name: Get the code and data
@@ -38,20 +40,60 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Run screener
+        id: screener
         run: python fno_screener.py
 
       - name: Collect macro data
+        id: macro
         run: python macro_data.py
         continue-on-error: true
 
       - name: Score stocks and build shortlist
+        id: scorer
         run: python scorer.py
 
+      - name: Prepare Claude task
+        id: prepare
+        run: python thesis_writer.py --prepare --max 6
+        continue-on-error: true
+
+      - name: Claude writes theses (Claude subscription)
+        id: claude
+        if: steps.prepare.outcome == 'success'
+        continue-on-error: true
+        uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          prompt: |
+            Read the file data/claude_task.md and carry out the task in it exactly.
+            Research with web search, then write your result to data/claude_output.json
+            as the task describes. Do not modify any other file and do not run git commands.
+          claude_args: |
+            --model ${{ vars.THESIS_MODEL || 'claude-sonnet-5-5' }}
+            --max-turns 60
+            --allowedTools "Read,Write,Glob,Grep,WebSearch,WebFetch"
+
+      - name: Save theses to database
+        id: import
+        if: steps.claude.outcome == 'success'
+        run: python thesis_writer.py --import --max 6
+        continue-on-error: true
+
+      - name: Send Telegram digest
+        if: always()
+        continue-on-error: true
+        run: python notify.py
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          STEP_STATUS: "screener=${{ steps.screener.outcome }},macro=${{ steps.macro.outcome }},scorer=${{ steps.scorer.outcome }},claude=${{ steps.claude.outcome }}"
+
       - name: Save results to the repository
+        if: always()
         run: |
           git config user.name  "fno-bot"
           git config user.email "fno-bot@users.noreply.github.com"
-          git add fno.db data/
+          git add -A fno.db data/ 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "No new data to save."
           else
