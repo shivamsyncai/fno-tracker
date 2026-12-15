@@ -52,6 +52,11 @@ jobs:
         id: scorer
         run: python scorer.py
 
+      - name: Update scorecard
+        id: scorecard
+        run: python scorecard.py
+        continue-on-error: true
+
       - name: Prepare Claude task
         id: prepare
         run: python thesis_writer.py --prepare --max 6
@@ -86,7 +91,7 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          STEP_STATUS: "screener=${{ steps.screener.outcome }},macro=${{ steps.macro.outcome }},scorer=${{ steps.scorer.outcome }},claude=${{ steps.claude.outcome }}"
+          STEP_STATUS: "screener=${{ steps.screener.outcome }},macro=${{ steps.macro.outcome }},scorer=${{ steps.scorer.outcome }},scorecard=${{ steps.scorecard.outcome }},claude=${{ steps.claude.outcome }}"
 
       - name: Save results to the repository
         if: always()
