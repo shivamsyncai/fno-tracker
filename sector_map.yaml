@@ -1,0 +1,79 @@
+# STEP 4 - Macro -> Sector -> Stock map
+# =======================================
+# This file is yours to refine. Two parts:
+#
+# 1. sectors: for each sector
+#      index:   the sector index from macro_data.py used for sector momentum (or null)
+#      drivers: macro series that move this sector, with a weight:
+#               +1 = sector tends to RISE when the series rises
+#               -1 = sector tends to FALL when the series rises
+#               use smaller numbers (0.3, 0.5) for weaker links
+#    Series names must match macro_data.py (BRENT, USDINR, US10Y, COPPER, ...).
+#
+# 2. stocks: which F&O stocks belong to each sector.
+#    The scorer prints any F&O stock it can't find here - add it to a sector.
+#    NSE changes the F&O list a few times a year, so check that list now and then.
+
+sectors:
+  BANKS:            {index: BANKNIFTY,      drivers: {US10Y: -0.5, INDIA_VIX: -0.5, USDINR: -0.3}}
+  PSU_BANKS:        {index: NIFTY_PSU_BANK, drivers: {US10Y: -0.5, INDIA_VIX: -0.5}}
+  NBFC:             {index: BANKNIFTY,      drivers: {US10Y: -0.7, INDIA_VIX: -0.3}}
+  CAPITAL_MARKETS:  {index: null,           drivers: {NIFTY: 0.6, INDIA_VIX: 0.2}}
+  INSURANCE:        {index: null,           drivers: {US10Y: -0.3}}
+  GOLD_FINANCE:     {index: null,           drivers: {GOLD: 1.0}}
+  IT:               {index: NIFTY_IT,       drivers: {USDINR: 0.7, NASDAQ: 0.8, US_VIX: -0.3}}
+  PHARMA:           {index: NIFTY_PHARMA,   drivers: {USDINR: 0.7}}
+  HEALTHCARE:       {index: NIFTY_PHARMA,   drivers: {}}
+  AUTO:             {index: NIFTY_AUTO,     drivers: {BRENT: -0.4}}
+  TYRES:            {index: NIFTY_AUTO,     drivers: {BRENT: -0.8}}
+  FMCG:             {index: NIFTY_FMCG,     drivers: {BRENT: -0.3}}
+  PAINTS_CHEMICALS: {index: null,           drivers: {BRENT: -0.8}}
+  METALS:           {index: NIFTY_METAL,    drivers: {COPPER: 0.6, ALUMINIUM: 0.5, CHINA_LARGECAP: 0.5, DXY: -0.4}}
+  OIL_UPSTREAM:     {index: NIFTY_ENERGY,   drivers: {BRENT: 1.0}}
+  OMC:              {index: NIFTY_ENERGY,   drivers: {BRENT: -1.0}}
+  OIL_GAS:          {index: NIFTY_ENERGY,   drivers: {BRENT: 0.2, NAT_GAS: -0.3}}
+  POWER:            {index: NIFTY_ENERGY,   drivers: {NAT_GAS: -0.2, US10Y: -0.3}}
+  CAPITAL_GOODS:    {index: null,           drivers: {US10Y: -0.3, COPPER: -0.3}}
+  CEMENT:           {index: null,           drivers: {BRENT: -0.4, NAT_GAS: -0.2}}
+  REALTY:           {index: NIFTY_REALTY,   drivers: {US10Y: -0.6}}
+  TELECOM:          {index: null,           drivers: {}}
+  CONSUMER:         {index: null,           drivers: {US10Y: -0.4, NASDAQ: 0.3}}
+  AVIATION:         {index: null,           drivers: {BRENT: -1.0, USDINR: -0.6}}
+  INFRA_LOGISTICS:  {index: null,           drivers: {US10Y: -0.3}}
+
+stocks:
+  BANKS: [HDFCBANK, ICICIBANK, KOTAKBANK, AXISBANK, INDUSINDBK, FEDERALBNK, IDFCFIRSTB,
+          AUBANK, BANDHANBNK, YESBANK, RBLBANK]
+  PSU_BANKS: [SBIN, BANKBARODA, PNB, CANBK, UNIONBANK, INDIANB, BANKINDIA]
+  NBFC: [BAJFINANCE, BAJAJFINSV, SHRIRAMFIN, CHOLAFIN, LICHSGFIN, PFC, RECLTD, LTF, SBICARD,
+         PNBHOUSING, HUDCO, IRFC, POONAWALLA, ABCAPITAL, JIOFIN, IREDA, BAJAJHFL]
+  CAPITAL_MARKETS: [BSE, MCX, CDSL, CAMS, KFINTECH, ANGELONE, 360ONE, NUVAMA, HDFCAMC, IIFL]
+  INSURANCE: [SBILIFE, HDFCLIFE, ICICIGI, ICICIPRULI, LICI]
+  GOLD_FINANCE: [MUTHOOTFIN, MANAPPURAM]
+  IT: [TCS, INFY, HCLTECH, WIPRO, TECHM, LTIM, MPHASIS, COFORGE, PERSISTENT, OFSS, KPITTECH,
+       TATAELXSI, TATATECH, CYIENT]
+  PHARMA: [SUNPHARMA, DRREDDY, CIPLA, DIVISLAB, LUPIN, AUROPHARMA, ZYDUSLIFE, TORNTPHARM, ALKEM,
+           BIOCON, GLENMARK, MANKIND, LAURUSLABS, PPLPHARMA]
+  HEALTHCARE: [APOLLOHOSP, MAXHEALTH, FORTIS]
+  AUTO: [MARUTI, M&M, TATAMOTORS, TMPV, BAJAJ-AUTO, HEROMOTOCO, EICHERMOT, TVSMOTOR, ASHOKLEY,
+         TIINDIA, BOSCHLTD, MOTHERSON, BHARATFORG, SONACOMS, EXIDEIND, UNOMINDA]
+  TYRES: [MRF, APOLLOTYRE, BALKRISIND]
+  FMCG: [HINDUNILVR, ITC, NESTLEIND, BRITANNIA, DABUR, MARICO, GODREJCP, COLPAL, TATACONSUM,
+         UNITDSPR, VBL, PATANJALI]
+  PAINTS_CHEMICALS: [ASIANPAINT, PIDILITIND, SRF, PIIND, UPL]
+  METALS: [TATASTEEL, JSWSTEEL, HINDALCO, VEDL, SAIL, JINDALSTEL, NMDC, NATIONALUM, HINDZINC,
+           HINDCOPPER, APLAPOLLO]
+  OIL_UPSTREAM: [ONGC, OIL]
+  OMC: [BPCL, IOC, HINDPETRO]
+  OIL_GAS: [RELIANCE, GAIL, PETRONET, IGL]
+  POWER: [NTPC, POWERGRID, TATAPOWER, ADANIGREEN, ADANIENSOL, NHPC, JSWENERGY, TORNTPOWER,
+          SUZLON, INOXWIND, CESC, WAAREEENER, PREMIERENE]
+  CAPITAL_GOODS: [LT, BEL, HAL, BHEL, SIEMENS, ABB, CGPOWER, CUMMINSIND, MAZDOCK, BDL, POLYCAB,
+                  KEI, HAVELLS, SOLARINDS, DIXON, KAYNES, AMBER, PGEL, VOLTAS, BLUESTARCO]
+  CEMENT: [ULTRACEMCO, GRASIM, SHREECEM, AMBUJACEM, DALBHARAT]
+  REALTY: [DLF, GODREJPROP, OBEROIRLTY, LODHA, PRESTIGE, PHOENIXLTD]
+  TELECOM: [BHARTIARTL, IDEA, INDUSTOWER]
+  CONSUMER: [TITAN, TRENT, DMART, ETERNAL, SWIGGY, NYKAA, PAYTM, POLICYBZR, NAUKRI, INDHOTEL,
+             JUBLFOOD, KALYANKJIL, DELHIVERY]
+  AVIATION: [INDIGO]
+  INFRA_LOGISTICS: [ADANIPORTS, ADANIENT, CONCOR, GMRAIRPORT, IRCTC, RVNL, NBCC, NCC]
