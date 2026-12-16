@@ -1,0 +1,219 @@
+date,symbol,sector,score,agree,active,pos_today,pos_5d,macro,momentum,rel_str,fut_close,price_chg_pct,oi_chg_pct,buildup,pcr,price_5d_pct,oi_5d_pct,in_ban,reasons
+2026-12-15,SWIGGY,CONSUMER,5.54,3,3,3.0,0.0,0.36,0.0,2.91,217.22,6.18,11.88,Long Buildup,1.0,,,False,"Long Buildup today (price +6.2%, OI +11.9%); CONSUMER tailwind: US10Y -14.5bp in 5d; Outperforming Nifty by 5.8%; PCR 1.00"
+2026-12-15,GLENMARK,PHARMA,4.46,3,4,1.74,0.0,-0.51,2.75,2.48,3109.2,5.32,2.27,Long Buildup,0.56,,,False,"Long Buildup today (price +5.3%, OI +2.3%); PHARMA headwind: USDINR -0.6% in 5d; NIFTY_PHARMA beating Nifty by 8.3% (20d); Outperforming Nifty by 5.0%; PCR 0.56"
+2026-12-15,PGEL,CAPITAL_GOODS,3.52,3,3,1.24,0.0,0.79,0.0,1.98,572.45,4.33,1.43,Long Buildup,0.47,,,False,"Long Buildup today (price +4.3%, OI +1.4%); CAPITAL_GOODS tailwind: US10Y -14.5bp in 5d; CAPITAL_GOODS tailwind: COPPER -4.2% in 5d; Outperforming Nifty by 4.0%; PCR 0.47"
+2026-12-15,BHARATFORG,AUTO,3.43,4,4,1.41,0.0,0.42,0.69,1.68,1981.4,3.73,-8.47,Short Covering,0.65,,,False,"Short Covering today (price +3.7%, OI -8.5%); AUTO tailwind: BRENT -8.2% in 5d; NIFTY_AUTO beating Nifty by 2.1% (20d); Outperforming Nifty by 3.4%; PCR 0.65"
+2026-12-15,JUBLFOOD,CONSUMER,3.42,3,3,1.38,0.0,0.36,0.0,2.24,432.15,4.84,-6.34,Short Covering,0.79,,,False,"Short Covering today (price +4.8%, OI -6.3%); CONSUMER tailwind: US10Y -14.5bp in 5d; Outperforming Nifty by 4.5%; PCR 0.79"
+2026-12-15,MPHASIS,IT,3.38,3,4,3.0,0.0,-1.23,0.47,1.83,2530.1,4.02,10.76,Long Buildup,0.58,,,False,"Long Buildup today (price +4.0%, OI +10.8%); IT headwind: NASDAQ -2.2% in 5d; IT headwind: USDINR -0.6% in 5d; NIFTY_IT beating Nifty by 1.4% (20d); Outperforming Nifty by 3.7%; PCR 0.58"
+2026-12-15,SONACOMS,AUTO,3.07,4,4,1.62,0.0,0.42,0.69,0.91,1002.6,2.18,4.83,Long Buildup,0.86,,,False,"Long Buildup today (price +2.2%, OI +4.8%); AUTO tailwind: BRENT -8.2% in 5d; NIFTY_AUTO beating Nifty by 2.1% (20d); Outperforming Nifty by 1.8%; PCR 0.86"
+2026-12-15,SUNPHARMA,PHARMA,2.96,3,4,1.16,0.0,-0.51,2.75,1.25,2047.3,2.85,1.88,Long Buildup,0.66,,,False,"Long Buildup today (price +2.9%, OI +1.9%); PHARMA headwind: USDINR -0.6% in 5d; NIFTY_PHARMA beating Nifty by 8.3% (20d); Outperforming Nifty by 2.5%; PCR 0.66"
+2026-12-15,BIOCON,PHARMA,2.79,3,4,1.04,0.0,-0.51,2.75,1.18,423.55,2.73,1.58,Long Buildup,0.74,,,False,"Long Buildup today (price +2.7%, OI +1.6%); PHARMA headwind: USDINR -0.6% in 5d; NIFTY_PHARMA beating Nifty by 8.3% (20d); Outperforming Nifty by 2.4%; PCR 0.74"
+2026-12-15,COROMANDEL,UNMAPPED,2.68,2,2,1.93,0.0,0.0,0.0,1.0,2097.3,2.35,6.36,Long Buildup,0.45,,,False,"Long Buildup today (price +2.4%, OI +6.4%); Outperforming Nifty by 2.0%; PCR 0.45"
+2026-12-15,BOSCHLTD,AUTO,2.58,4,4,1.53,0.0,0.42,0.69,0.38,58050.0,1.13,8.26,Long Buildup,1.02,,,False,"Long Buildup today (price +1.1%, OI +8.3%); AUTO tailwind: BRENT -8.2% in 5d; NIFTY_AUTO beating Nifty by 2.1% (20d); PCR 1.02"
+2026-12-15,EICHERMOT,AUTO,2.56,4,4,1.12,0.0,0.42,0.69,0.9,8512.5,2.15,2.35,Long Buildup,0.91,,,False,"Long Buildup today (price +2.1%, OI +2.4%); AUTO tailwind: BRENT -8.2% in 5d; NIFTY_AUTO beating Nifty by 2.1% (20d); Outperforming Nifty by 1.8%; PCR 0.91"
+2026-12-15,BAJAJ-AUTO,AUTO,2.56,4,4,1.31,0.0,0.42,0.69,0.65,10771.0,1.66,4.13,Long Buildup,0.71,,,False,"Long Buildup today (price +1.7%, OI +4.1%); AUTO tailwind: BRENT -8.2% in 5d; NIFTY_AUTO beating Nifty by 2.1% (20d); Outperforming Nifty by 1.3%; PCR 0.71"
+2026-12-15,APOLLOHOSP,HEALTHCARE,2.23,3,3,0.43,0.0,0.0,2.75,0.57,9580.0,1.5,-1.95,Short Covering,0.73,,,False,"Short Covering today (price +1.5%, OI -1.9%); NIFTY_PHARMA beating Nifty by 8.3% (20d); Outperforming Nifty by 1.1%; PCR 0.73"
+2026-12-15,APARINDS,UNMAPPED,2.21,2,2,1.75,0.0,0.0,0.0,0.61,15153.0,1.58,7.79,Long Buildup,0.42,,,False,"Long Buildup today (price +1.6%, OI +7.8%); Outperforming Nifty by 1.2%; PCR 0.42"
+2026-12-15,UNOMINDA,AUTO,2.17,4,4,0.71,0.0,0.42,0.69,0.94,1452.2,2.23,-3.57,Short Covering,0.57,,,False,"Short Covering today (price +2.2%, OI -3.6%); AUTO tailwind: BRENT -8.2% in 5d; NIFTY_AUTO beating Nifty by 2.1% (20d); Outperforming Nifty by 1.9%; PCR 0.57"
+2026-12-15,HEROMOTOCO,AUTO,2.14,4,4,0.69,0.0,0.42,0.69,0.91,5369.0,2.18,-3.5,Short Covering,0.59,,,False,"Short Covering today (price +2.2%, OI -3.5%); AUTO tailwind: BRENT -8.2% in 5d; NIFTY_AUTO beating Nifty by 2.1% (20d); Outperforming Nifty by 1.8%; PCR 0.59"
+2026-12-15,LODHA,REALTY,2.04,3,3,0.74,0.0,0.88,0.82,0.02,1247.8,0.4,5.47,Long Buildup,0.81,,,False,"Long Buildup today (price +0.4%, OI +5.5%); REALTY tailwind: US10Y -14.5bp in 5d; NIFTY_REALTY beating Nifty by 2.5% (20d); PCR 0.81"
+2026-12-15,MOTHERSON,AUTO,1.83,4,4,0.7,0.0,0.42,0.69,0.49,169.8,1.34,1.45,Long Buildup,0.46,,,False,"Long Buildup today (price +1.3%, OI +1.4%); AUTO tailwind: BRENT -8.2% in 5d; NIFTY_AUTO beating Nifty by 2.1% (20d); PCR 0.46"
+2026-12-15,DLF,REALTY,1.8,3,3,0.0,0.0,0.88,0.82,0.68,812.1,1.73,0.53,Neutral,0.62,,,False,REALTY tailwind: US10Y -14.5bp in 5d; NIFTY_REALTY beating Nifty by 2.5% (20d); Outperforming Nifty by 1.4%; PCR 0.62
+2026-12-15,INDIGO,AVIATION,1.66,1,1,0.0,0.0,1.48,0.0,0.24,5808.5,0.84,-0.05,Neutral,0.59,,,False,AVIATION tailwind: BRENT -8.2% in 5d; AVIATION tailwind: USDINR -0.6% in 5d; PCR 0.59
+2026-12-15,FEDERALBNK,BANKS,1.65,3,3,0.43,0.0,0.93,0.37,0.14,351.65,0.64,1.15,Long Buildup,0.6,,,False,"Long Buildup today (price +0.6%, OI +1.1%); BANKS tailwind: US10Y -14.5bp in 5d; BANKNIFTY beating Nifty by 1.1% (20d); PCR 0.60"
+2026-12-15,MANKIND,PHARMA,1.58,2,3,0.55,0.0,-0.51,2.75,0.22,2842.1,0.79,1.56,Long Buildup,0.6,,,False,"Long Buildup today (price +0.8%, OI +1.6%); PHARMA headwind: USDINR -0.6% in 5d; NIFTY_PHARMA beating Nifty by 8.3% (20d); PCR 0.60"
+2026-12-15,LT,CAPITAL_GOODS,1.57,2,2,0.0,0.0,0.79,0.0,1.04,4281.3,2.43,0.99,Neutral,0.65,,,False,CAPITAL_GOODS tailwind: US10Y -14.5bp in 5d; CAPITAL_GOODS tailwind: COPPER -4.2% in 5d; Outperforming Nifty by 2.1%; PCR 0.65
+2026-12-15,TVSMOTOR,AUTO,1.56,3,3,0.0,0.0,0.42,0.69,1.06,4499.5,2.48,0.93,Neutral,0.77,,,False,AUTO tailwind: BRENT -8.2% in 5d; NIFTY_AUTO beating Nifty by 2.1% (20d); Outperforming Nifty by 2.1%; PCR 0.77
+2026-12-15,LAURUSLABS,PHARMA,1.52,2,3,0.0,0.0,-0.51,2.75,0.87,2838.6,2.1,0.21,Neutral,1.0,,,False,PHARMA headwind: USDINR -0.6% in 5d; NIFTY_PHARMA beating Nifty by 8.3% (20d); Outperforming Nifty by 1.7%; PCR 1.00
+2026-12-15,HINDPETRO,OMC,1.51,3,4,0.65,0.0,1.04,-1.4,0.69,397.15,1.74,-3.94,Short Covering,0.72,,,False,"Short Covering today (price +1.7%, OI -3.9%); OMC tailwind: BRENT -8.2% in 5d; NIFTY_ENERGY lagging Nifty by 4.2% (20d); Outperforming Nifty by 1.4%; PCR 0.72"
+2026-12-15,UNIONBANK,PSU_BANKS,1.46,3,4,0.7,0.0,0.71,-0.8,0.6,205.83,1.57,1.25,Long Buildup,0.32,,,False,"Long Buildup today (price +1.6%, OI +1.2%); PSU_BANKS tailwind: US10Y -14.5bp in 5d; NIFTY_PSU_BANK lagging Nifty by 2.4% (20d); Outperforming Nifty by 1.2%; PCR 0.32"
+2026-12-15,SRF,PAINTS_CHEMICALS,1.44,2,2,0.0,0.0,0.83,0.0,0.82,2686.9,1.99,0.09,Neutral,0.58,,,False,PAINTS_CHEMICALS tailwind: BRENT -8.2% in 5d; Outperforming Nifty by 1.6%; PCR 0.58
+2026-12-15,CROMPTON,UNMAPPED,1.37,2,2,0.86,0.0,0.0,0.0,0.68,211.57,1.71,1.75,Long Buildup,0.54,,,False,"Long Buildup today (price +1.7%, OI +1.8%); Outperforming Nifty by 1.4%; PCR 0.54"
+2026-12-15,ICICILIFE,UNMAPPED,1.34,2,2,0.9,0.0,0.0,0.0,0.58,464.5,1.52,2.13,Long Buildup,0.73,,,False,"Long Buildup today (price +1.5%, OI +2.1%); Outperforming Nifty by 1.2%; PCR 0.73"
+2026-12-15,PFC,NBFC,1.32,2,2,0.0,0.0,1.01,0.37,0.16,318.35,0.68,-0.13,Neutral,0.48,,,False,NBFC tailwind: US10Y -14.5bp in 5d; BANKNIFTY beating Nifty by 1.1% (20d); PCR 0.48
+2026-12-15,MAXHEALTH,HEALTHCARE,1.31,1,1,0.0,0.0,0.0,2.75,-0.09,1097.6,0.18,-1.28,Neutral,0.65,,,False,NIFTY_PHARMA beating Nifty by 8.3% (20d); PCR 0.65
+2026-12-15,IOC,OMC,1.3,2,3,0.78,0.0,1.04,-1.4,0.24,147.0,0.84,2.87,Long Buildup,0.79,,,False,"Long Buildup today (price +0.8%, OI +2.9%); OMC tailwind: BRENT -8.2% in 5d; NIFTY_ENERGY lagging Nifty by 4.2% (20d); PCR 0.79"
+2026-12-15,CIPLA,PHARMA,1.3,2,3,0.0,0.0,-0.51,2.75,0.57,1531.8,1.51,-0.14,Neutral,0.62,,,False,PHARMA headwind: USDINR -0.6% in 5d; NIFTY_PHARMA beating Nifty by 8.3% (20d); Outperforming Nifty by 1.1%; PCR 0.62
+2026-12-15,PNBHOUSING,NBFC,1.29,2,2,0.0,0.0,1.01,0.37,0.12,1129.7,0.61,0.08,Neutral,0.59,,,False,NBFC tailwind: US10Y -14.5bp in 5d; BANKNIFTY beating Nifty by 1.1% (20d); PCR 0.59
+2026-12-15,MARICO,FMCG,1.29,3,3,0.45,0.0,0.31,0.19,0.58,955.6,1.52,-2.11,Short Covering,0.76,,,False,"Short Covering today (price +1.5%, OI -2.1%); FMCG tailwind: BRENT -8.2% in 5d; Outperforming Nifty by 1.2%; PCR 0.76"
+2026-12-15,ZYDUSLIFE,PHARMA,1.28,2,3,0.0,0.0,-0.51,2.75,0.55,1273.5,1.46,-0.18,Neutral,0.74,,,False,PHARMA headwind: USDINR -0.6% in 5d; NIFTY_PHARMA beating Nifty by 8.3% (20d); Outperforming Nifty by 1.1%; PCR 0.74
+2026-12-15,KALYANKJIL,CONSUMER,1.27,2,2,0.0,0.0,0.36,0.0,1.21,709.0,2.78,-0.92,Neutral,0.65,,,False,CONSUMER tailwind: US10Y -14.5bp in 5d; Outperforming Nifty by 2.4%; PCR 0.65
+2026-12-15,MARUTI,AUTO,1.26,4,4,0.3,0.0,0.42,0.69,0.26,13739.0,0.89,-1.63,Short Covering,0.44,,,False,"Short Covering today (price +0.9%, OI -1.6%); AUTO tailwind: BRENT -8.2% in 5d; NIFTY_AUTO beating Nifty by 2.1% (20d); PCR 0.44"
+2026-12-15,SHRIRAMFIN,NBFC,1.22,2,2,0.0,0.0,1.01,0.37,0.03,900.95,0.42,0.42,Neutral,0.46,,,False,NBFC tailwind: US10Y -14.5bp in 5d; BANKNIFTY beating Nifty by 1.1% (20d); PCR 0.46
+2026-12-15,CUMMINSIND,CAPITAL_GOODS,1.2,2,2,0.0,0.0,0.79,0.0,0.54,4308.8,1.45,-0.83,Neutral,0.66,,,False,CAPITAL_GOODS tailwind: US10Y -14.5bp in 5d; CAPITAL_GOODS tailwind: COPPER -4.2% in 5d; Outperforming Nifty by 1.1%; PCR 0.66
+2026-12-15,ATHERENERG,UNMAPPED,1.19,2,2,0.85,0.0,0.0,0.0,0.44,2049.8,1.25,2.32,Long Buildup,0.53,,,False,"Long Buildup today (price +1.2%, OI +2.3%); PCR 0.53"
+2026-12-15,BHEL,CAPITAL_GOODS,1.19,2,2,0.0,0.0,0.79,0.0,0.53,435.85,1.42,-0.54,Neutral,0.58,,,False,CAPITAL_GOODS tailwind: US10Y -14.5bp in 5d; CAPITAL_GOODS tailwind: COPPER -4.2% in 5d; Outperforming Nifty by 1.1%; PCR 0.58
+2026-12-15,DRREDDY,PHARMA,1.19,2,3,0.0,0.0,-0.51,2.75,0.43,1390.0,1.22,-0.3,Neutral,0.44,,,False,PHARMA headwind: USDINR -0.6% in 5d; NIFTY_PHARMA beating Nifty by 8.3% (20d); PCR 0.44
+2026-12-15,AUROPHARMA,PHARMA,1.18,2,3,0.0,0.0,-0.51,2.75,0.42,1927.7,1.21,-0.22,Neutral,0.67,,,False,PHARMA headwind: USDINR -0.6% in 5d; NIFTY_PHARMA beating Nifty by 8.3% (20d); PCR 0.67
+2026-12-15,SBICARD,NBFC,1.17,2,2,0.0,0.0,1.01,0.37,-0.04,562.55,0.29,-0.64,Neutral,0.35,,,False,NBFC tailwind: US10Y -14.5bp in 5d; BANKNIFTY beating Nifty by 1.1% (20d); PCR 0.35
+2026-12-15,HDFCLIFE,INSURANCE,1.15,3,3,0.3,0.0,0.44,0.0,0.54,612.6,1.44,-1.02,Short Covering,0.62,,,False,"Short Covering today (price +1.4%, OI -1.0%); INSURANCE tailwind: US10Y -14.5bp in 5d; Outperforming Nifty by 1.1%; PCR 0.62"
+2026-12-15,SOLARINDS,CAPITAL_GOODS,1.15,2,2,0.0,0.0,0.79,0.0,0.48,20140.0,1.31,0.19,Neutral,0.87,,,False,CAPITAL_GOODS tailwind: US10Y -14.5bp in 5d; CAPITAL_GOODS tailwind: COPPER -4.2% in 5d; PCR 0.87
+2026-12-15,AXISBANK,BANKS,1.14,2,2,0.0,0.0,0.93,0.37,0.04,1471.8,0.44,0.61,Neutral,0.8,,,False,BANKS tailwind: US10Y -14.5bp in 5d; BANKNIFTY beating Nifty by 1.1% (20d); PCR 0.80
+2026-12-15,ASHOKLEY,AUTO,1.14,3,3,0.3,0.0,0.42,0.69,0.09,151.84,0.54,-2.74,Short Covering,0.55,,,False,"Short Covering today (price +0.5%, OI -2.7%); AUTO tailwind: BRENT -8.2% in 5d; NIFTY_AUTO beating Nifty by 2.1% (20d); PCR 0.55"
+2026-12-15,BAJAJFINSV,NBFC,1.14,2,2,0.0,0.0,1.01,0.37,-0.08,1896.9,0.2,2.05,Neutral,0.51,,,False,NBFC tailwind: US10Y -14.5bp in 5d; BANKNIFTY beating Nifty by 1.1% (20d); PCR 0.51
+2026-12-15,PIIND,PAINTS_CHEMICALS,1.13,2,2,0.0,0.0,0.83,0.0,0.4,1364.8,1.16,-0.87,Neutral,0.52,,,False,PAINTS_CHEMICALS tailwind: BRENT -8.2% in 5d; PCR 0.52
+2026-12-15,LTF,NBFC,1.12,2,2,0.0,0.0,1.01,0.37,-0.1,268.3,0.15,0.66,Neutral,0.53,,,False,NBFC tailwind: US10Y -14.5bp in 5d; BANKNIFTY beating Nifty by 1.1% (20d); PCR 0.53
+2026-12-15,NAUKRI,CONSUMER,1.12,2,2,0.0,0.0,0.36,0.0,1.02,1300.7,2.39,-0.03,Neutral,0.53,,,False,CONSUMER tailwind: US10Y -14.5bp in 5d; Outperforming Nifty by 2.0%; PCR 0.53
+2026-12-15,ABCAPITAL,NBFC,1.12,2,2,0.0,0.0,1.01,0.37,-0.1,414.05,0.16,0.04,Neutral,0.59,,,False,NBFC tailwind: US10Y -14.5bp in 5d; BANKNIFTY beating Nifty by 1.1% (20d); PCR 0.59
+2026-12-15,HDFCBANK,BANKS,1.11,2,2,0.0,0.0,0.93,0.37,-0.01,878.1,0.34,-0.37,Neutral,0.65,,,False,BANKS tailwind: US10Y -14.5bp in 5d; BANKNIFTY beating Nifty by 1.1% (20d); PCR 0.65
+2026-12-15,GODREJPROP,REALTY,1.1,2,3,0.0,0.0,0.88,0.82,-0.26,1911.4,-0.15,-1.22,Neutral,0.63,,,False,REALTY tailwind: US10Y -14.5bp in 5d; NIFTY_REALTY beating Nifty by 2.5% (20d); PCR 0.63
+2026-12-15,JIOFIN,NBFC,1.1,2,2,0.0,0.0,1.01,0.37,-0.12,212.64,0.11,0.09,Neutral,0.63,,,False,NBFC tailwind: US10Y -14.5bp in 5d; BANKNIFTY beating Nifty by 1.1% (20d); PCR 0.63
+2026-12-15,M&M,AUTO,1.09,2,2,0.22,0.0,0.42,0.69,0.15,3541.7,0.65,-1.18,Short Covering,0.58,,,False,"Short Covering today (price +0.7%, OI -1.2%); AUTO tailwind: BRENT -8.2% in 5d; NIFTY_AUTO beating Nifty by 2.1% (20d); PCR 0.58"
+2026-12-15,DIXON,CAPITAL_GOODS,1.09,2,2,0.0,0.0,0.79,0.0,0.4,12612.0,1.17,-0.03,Neutral,0.41,,,False,CAPITAL_GOODS tailwind: US10Y -14.5bp in 5d; CAPITAL_GOODS tailwind: COPPER -4.2% in 5d; PCR 0.41
+2026-12-15,RECLTD,NBFC,1.09,2,2,0.0,0.0,1.01,0.37,-0.14,286.65,0.07,0.23,Neutral,0.71,,,False,NBFC tailwind: US10Y -14.5bp in 5d; BANKNIFTY beating Nifty by 1.1% (20d); PCR 0.71
+2026-12-15,YESBANK,BANKS,1.08,2,2,0.0,0.0,0.93,0.37,-0.04,18.03,0.28,0.02,Neutral,0.47,,,False,BANKS tailwind: US10Y -14.5bp in 5d; BANKNIFTY beating Nifty by 1.1% (20d); PCR 0.47
+2026-12-15,SBILIFE,INSURANCE,1.08,2,2,0.0,0.0,0.44,0.0,0.86,1812.2,2.07,-0.14,Neutral,0.59,,,False,INSURANCE tailwind: US10Y -14.5bp in 5d; Outperforming Nifty by 1.7%; PCR 0.59
+2026-12-15,PHOENIXLTD,REALTY,1.08,2,3,0.0,0.0,0.88,0.82,-0.28,2315.4,-0.21,3.01,Neutral,0.54,,,False,REALTY tailwind: US10Y -14.5bp in 5d; NIFTY_REALTY beating Nifty by 2.5% (20d); PCR 0.54
+2026-12-15,IRFC,NBFC,1.07,2,2,0.0,0.0,1.01,0.37,-0.16,78.02,0.03,1.39,Neutral,0.5,,,False,NBFC tailwind: US10Y -14.5bp in 5d; BANKNIFTY beating Nifty by 1.1% (20d); PCR 0.50
+2026-12-15,TORNTPHARM,PHARMA,1.0,1,2,0.0,0.0,-0.51,2.75,0.18,5129.0,0.72,-0.09,Neutral,0.54,,,False,PHARMA headwind: USDINR -0.6% in 5d; NIFTY_PHARMA beating Nifty by 8.3% (20d); PCR 0.54
+2026-12-15,LICHSGFIN,NBFC,1.0,2,3,0.0,0.0,1.01,0.37,-0.26,569.35,-0.17,1.88,Neutral,0.45,,,False,NBFC tailwind: US10Y -14.5bp in 5d; BANKNIFTY beating Nifty by 1.1% (20d); PCR 0.45
+2026-12-15,POLYCAB,CAPITAL_GOODS,0.98,2,2,0.0,0.0,0.79,0.0,0.26,7485.5,0.87,-0.82,Neutral,0.34,,,False,CAPITAL_GOODS tailwind: US10Y -14.5bp in 5d; CAPITAL_GOODS tailwind: COPPER -4.2% in 5d; PCR 0.34
+2026-12-15,RBLBANK,BANKS,0.96,2,2,0.0,0.0,0.93,0.37,-0.21,417.35,-0.06,-0.65,Neutral,0.56,,,False,BANKS tailwind: US10Y -14.5bp in 5d; BANKNIFTY beating Nifty by 1.1% (20d); PCR 0.56
+2026-12-15,BANKINDIA,PSU_BANKS,0.95,3,4,0.31,0.0,0.71,-0.8,0.44,175.47,1.25,-1.19,Short Covering,0.8,,,False,"Short Covering today (price +1.2%, OI -1.2%); PSU_BANKS tailwind: US10Y -14.5bp in 5d; NIFTY_PSU_BANK lagging Nifty by 2.4% (20d); PCR 0.80"
+2026-12-15,CGPOWER,CAPITAL_GOODS,0.95,1,1,0.0,0.0,0.79,0.0,0.22,793.15,0.79,-0.88,Neutral,0.66,,,False,CAPITAL_GOODS tailwind: US10Y -14.5bp in 5d; CAPITAL_GOODS tailwind: COPPER -4.2% in 5d; PCR 0.66
+2026-12-15,BLUESTARCO,CAPITAL_GOODS,0.92,1,1,0.15,0.0,0.79,0.0,-0.02,1751.8,0.31,-1.1,Short Covering,0.52,,,False,"Short Covering today (price +0.3%, OI -1.1%); CAPITAL_GOODS tailwind: US10Y -14.5bp in 5d; CAPITAL_GOODS tailwind: COPPER -4.2% in 5d; PCR 0.52"
+2026-12-15,NYKAA,CONSUMER,0.91,2,2,0.0,0.0,0.36,0.0,0.73,376.9,1.82,0.71,Neutral,0.55,,,False,CONSUMER tailwind: US10Y -14.5bp in 5d; Outperforming Nifty by 1.5%; PCR 0.55
+2026-12-15,INDIANB,PSU_BANKS,0.9,3,4,0.39,0.0,0.71,-0.8,0.26,920.85,0.89,-2.69,Short Covering,0.52,,,False,"Short Covering today (price +0.9%, OI -2.7%); PSU_BANKS tailwind: US10Y -14.5bp in 5d; NIFTY_PSU_BANK lagging Nifty by 2.4% (20d); PCR 0.52"
+2026-12-15,BEL,CAPITAL_GOODS,0.89,1,1,0.0,0.0,0.79,0.0,0.13,427.4,0.62,0.3,Neutral,0.68,,,False,CAPITAL_GOODS tailwind: US10Y -14.5bp in 5d; CAPITAL_GOODS tailwind: COPPER -4.2% in 5d; PCR 0.68
+2026-12-15,SIEMENS,CAPITAL_GOODS,0.87,1,1,0.0,0.0,0.79,0.0,0.1,3716.7,0.56,-0.22,Neutral,0.56,,,False,CAPITAL_GOODS tailwind: US10Y -14.5bp in 5d; CAPITAL_GOODS tailwind: COPPER -4.2% in 5d; PCR 0.56
+2026-12-15,NESTLEIND,FMCG,0.87,3,3,0.26,0.0,0.31,0.19,0.27,1296.5,0.9,-1.21,Short Covering,0.79,,,False,"Short Covering today (price +0.9%, OI -1.2%); FMCG tailwind: BRENT -8.2% in 5d; PCR 0.79"
+2026-12-15,HAVELLS,CAPITAL_GOODS,0.87,1,1,0.0,0.0,0.79,0.0,0.1,1100.3,0.56,0.15,Neutral,0.48,,,False,CAPITAL_GOODS tailwind: US10Y -14.5bp in 5d; CAPITAL_GOODS tailwind: COPPER -4.2% in 5d; PCR 0.48
+2026-12-15,ICICIBANK,BANKS,0.86,2,3,0.0,0.0,0.93,0.37,-0.34,1674.7,-0.33,-0.58,Neutral,0.81,,,False,BANKS tailwind: US10Y -14.5bp in 5d; BANKNIFTY beating Nifty by 1.1% (20d); PCR 0.81
+2026-12-15,HAL,CAPITAL_GOODS,0.86,1,1,0.0,0.0,0.79,0.0,0.09,5522.0,0.54,-0.4,Neutral,0.65,,,False,CAPITAL_GOODS tailwind: US10Y -14.5bp in 5d; CAPITAL_GOODS tailwind: COPPER -4.2% in 5d; PCR 0.65
+2026-12-15,INOXWIND,POWER,0.85,3,4,0.45,0.0,0.33,-1.4,1.03,50.34,2.42,-1.33,Short Covering,0.42,,,False,"Short Covering today (price +2.4%, OI -1.3%); POWER tailwind: US10Y -14.5bp in 5d; NIFTY_ENERGY lagging Nifty by 4.2% (20d); Outperforming Nifty by 2.1%; PCR 0.42"
+2026-12-15,VOLTAS,CAPITAL_GOODS,0.85,1,1,0.0,0.0,0.79,0.0,0.08,1241.5,0.51,-0.4,Neutral,0.64,,,False,CAPITAL_GOODS tailwind: US10Y -14.5bp in 5d; CAPITAL_GOODS tailwind: COPPER -4.2% in 5d; PCR 0.64
+2026-12-15,DIVISLAB,PHARMA,0.83,1,2,0.0,0.0,-0.51,2.75,-0.05,12924.0,0.26,-0.81,Neutral,0.72,,,False,PHARMA headwind: USDINR -0.6% in 5d; NIFTY_PHARMA beating Nifty by 8.3% (20d); PCR 0.72
+2026-12-15,IDEA,TELECOM,0.83,1,1,0.0,0.0,0.0,0.0,1.1,11.59,2.57,0.54,Neutral,0.46,,,False,Outperforming Nifty by 2.2%; PCR 0.46
+2026-12-15,FORTIS,HEALTHCARE,0.82,1,2,0.0,0.0,0.0,2.75,-0.74,882.05,-1.13,0.25,Neutral,0.53,,,False,NIFTY_PHARMA beating Nifty by 8.3% (20d); Underperforming Nifty by 1.5%; PCR 0.53
+2026-12-15,DELHIVERY,CONSUMER,0.82,2,2,0.0,0.0,0.36,0.0,0.62,478.2,1.6,0.87,Neutral,0.42,,,False,CONSUMER tailwind: US10Y -14.5bp in 5d; Outperforming Nifty by 1.2%; PCR 0.42
+2026-12-15,KEI,CAPITAL_GOODS,0.82,1,1,0.0,0.0,0.79,0.0,0.05,3766.7,0.45,0.84,Neutral,0.48,,,False,CAPITAL_GOODS tailwind: US10Y -14.5bp in 5d; CAPITAL_GOODS tailwind: COPPER -4.2% in 5d; PCR 0.48
+2026-12-15,LUPIN,PHARMA,0.82,1,2,0.0,0.0,-0.51,2.75,-0.06,2115.8,0.24,1.5,Neutral,0.68,,,False,PHARMA headwind: USDINR -0.6% in 5d; NIFTY_PHARMA beating Nifty by 8.3% (20d); PCR 0.68
+2026-12-15,UJJIVANSFB,UNMAPPED,0.8,2,2,0.61,0.0,0.0,0.0,0.25,52.59,0.86,1.72,Long Buildup,0.69,,,False,"Long Buildup today (price +0.9%, OI +1.7%); PCR 0.69"
+2026-12-15,ASIANPAINT,PAINTS_CHEMICALS,0.8,1,1,0.0,0.0,0.83,0.0,-0.04,2630.0,0.29,0.04,Neutral,0.59,,,False,PAINTS_CHEMICALS tailwind: BRENT -8.2% in 5d; PCR 0.59
+2026-12-15,COLPAL,FMCG,0.77,2,2,0.0,0.0,0.31,0.19,0.49,1711.6,1.33,0.18,Neutral,0.63,,,False,FMCG tailwind: BRENT -8.2% in 5d; PCR 0.63
+2026-12-15,AMBER,CAPITAL_GOODS,0.77,1,1,0.0,0.0,0.79,0.0,-0.03,6775.0,0.3,-0.93,Neutral,0.5,,,False,CAPITAL_GOODS tailwind: US10Y -14.5bp in 5d; CAPITAL_GOODS tailwind: COPPER -4.2% in 5d; PCR 0.50
+2026-12-15,TIINDIA,AUTO,0.75,2,2,0.0,0.0,0.42,0.69,-0.02,2149.9,0.31,0.6,Neutral,0.74,,,False,AUTO tailwind: BRENT -8.2% in 5d; NIFTY_AUTO beating Nifty by 2.1% (20d); PCR 0.74
+2026-12-15,KAYNES,CAPITAL_GOODS,0.73,1,1,0.0,0.0,0.79,0.0,-0.08,2654.8,0.21,-1.14,Neutral,0.53,,,True,CAPITAL_GOODS tailwind: US10Y -14.5bp in 5d; CAPITAL_GOODS tailwind: COPPER -4.2% in 5d; PCR 0.53
+2026-12-15,BANKBARODA,PSU_BANKS,0.7,2,3,0.0,0.0,0.71,-0.8,0.52,298.45,1.41,-0.2,Neutral,0.7,,,False,PSU_BANKS tailwind: US10Y -14.5bp in 5d; NIFTY_PSU_BANK lagging Nifty by 2.4% (20d); Outperforming Nifty by 1.0%; PCR 0.70
+2026-12-15,PIDILITIND,PAINTS_CHEMICALS,0.7,1,1,0.0,0.0,0.83,0.0,-0.18,1646.7,0.01,0.85,Neutral,0.41,,,False,PAINTS_CHEMICALS tailwind: BRENT -8.2% in 5d; PCR 0.41
+2026-12-15,ABB,CAPITAL_GOODS,0.7,1,1,0.0,0.0,0.79,0.0,-0.12,7469.0,0.11,0.15,Neutral,0.6,,,False,CAPITAL_GOODS tailwind: US10Y -14.5bp in 5d; CAPITAL_GOODS tailwind: COPPER -4.2% in 5d; PCR 0.60
+2026-12-15,TATACONSUM,FMCG,0.7,1,1,0.22,0.0,0.31,0.19,0.1,1152.2,0.56,-1.36,Short Covering,0.6,,,False,"Short Covering today (price +0.6%, OI -1.4%); FMCG tailwind: BRENT -8.2% in 5d; PCR 0.60"
+2026-12-15,AUBANK,BANKS,0.69,2,3,0.0,0.0,0.93,0.37,-0.57,961.0,-0.78,0.82,Neutral,0.46,,,False,BANKS tailwind: US10Y -14.5bp in 5d; BANKNIFTY beating Nifty by 1.1% (20d); Underperforming Nifty by 1.1%; PCR 0.46
+2026-12-15,TITAN,CONSUMER,0.68,2,2,0.0,0.0,0.36,0.0,0.42,4811.7,1.2,-0.66,Neutral,0.57,,,False,CONSUMER tailwind: US10Y -14.5bp in 5d; PCR 0.57
+2026-12-15,LICI,INSURANCE,0.68,2,2,0.0,0.0,0.44,0.0,0.32,416.3,0.99,0.07,Neutral,0.46,,,False,INSURANCE tailwind: US10Y -14.5bp in 5d; PCR 0.46
+2026-12-15,TMPV,AUTO,0.68,2,2,0.0,0.0,0.42,0.69,-0.12,263.1,0.13,0.28,Neutral,0.45,,,False,AUTO tailwind: BRENT -8.2% in 5d; NIFTY_AUTO beating Nifty by 2.1% (20d); PCR 0.45
+2026-12-15,IDFCFIRSTB,BANKS,0.68,2,3,0.0,0.0,0.93,0.37,-0.58,82.86,-0.81,0.75,Neutral,0.7,,,False,BANKS tailwind: US10Y -14.5bp in 5d; BANKNIFTY beating Nifty by 1.1% (20d); Underperforming Nifty by 1.2%; PCR 0.70
+2026-12-15,KOTAKBANK,BANKS,0.67,2,3,0.0,0.0,0.93,0.37,-0.6,517.3,-0.83,0.15,Neutral,0.58,,,False,BANKS tailwind: US10Y -14.5bp in 5d; BANKNIFTY beating Nifty by 1.1% (20d); Underperforming Nifty by 1.2%; PCR 0.58
+2026-12-15,TRENT,CONSUMER,0.66,2,2,0.0,0.0,0.36,0.0,0.4,3205.3,1.16,-0.47,Neutral,0.52,,,False,CONSUMER tailwind: US10Y -14.5bp in 5d; PCR 0.52
+2026-12-15,ETERNAL,CONSUMER,0.65,2,2,0.0,0.0,0.36,0.0,0.39,410.8,1.14,-0.07,Neutral,0.84,,,False,CONSUMER tailwind: US10Y -14.5bp in 5d; PCR 0.84
+2026-12-15,MAHABANK,UNMAPPED,0.65,2,2,0.38,0.0,0.0,0.0,0.36,104.55,1.08,-2.15,Short Covering,0.58,,,False,"Short Covering today (price +1.1%, OI -2.1%); PCR 0.58"
+2026-12-15,SUZLON,POWER,0.64,3,4,0.61,0.0,0.33,-1.4,0.53,34.14,1.43,1.04,Long Buildup,0.37,,,False,"Long Buildup today (price +1.4%, OI +1.0%); POWER tailwind: US10Y -14.5bp in 5d; NIFTY_ENERGY lagging Nifty by 4.2% (20d); Outperforming Nifty by 1.1%; PCR 0.37"
+2026-12-15,ALKEM,PHARMA,0.59,1,3,0.0,0.0,-0.51,2.75,-0.37,5213.5,-0.38,0.48,Neutral,0.38,,,False,PHARMA headwind: USDINR -0.6% in 5d; NIFTY_PHARMA beating Nifty by 8.3% (20d); PCR 0.38
+2026-12-15,MAZDOCK,CAPITAL_GOODS,0.58,1,2,0.0,0.0,0.79,0.0,-0.28,1897.4,-0.21,0.71,Neutral,0.43,,,False,CAPITAL_GOODS tailwind: US10Y -14.5bp in 5d; CAPITAL_GOODS tailwind: COPPER -4.2% in 5d; PCR 0.43
+2026-12-15,BDL,CAPITAL_GOODS,0.57,1,2,0.0,0.0,0.79,0.0,-0.29,1142.0,-0.22,0.8,Neutral,0.47,,,False,CAPITAL_GOODS tailwind: US10Y -14.5bp in 5d; CAPITAL_GOODS tailwind: COPPER -4.2% in 5d; PCR 0.47
+2026-12-15,BPCL,OMC,0.56,2,3,0.0,0.0,1.04,-1.4,0.3,302.3,0.95,-0.01,Neutral,0.77,,,False,OMC tailwind: BRENT -8.2% in 5d; NIFTY_ENERGY lagging Nifty by 4.2% (20d); PCR 0.77
+2026-12-15,ENRIN,UNMAPPED,0.53,2,2,0.27,0.0,0.0,0.0,0.34,3419.6,1.05,-1.1,Short Covering,0.45,,,False,"Short Covering today (price +1.1%, OI -1.1%); PCR 0.45"
+2026-12-15,GODREJCP,FMCG,0.52,1,1,0.0,0.0,0.31,0.19,0.16,901.05,0.67,-0.16,Neutral,0.64,,,False,FMCG tailwind: BRENT -8.2% in 5d; PCR 0.64
+2026-12-15,BAJFINANCE,NBFC,0.51,2,3,-0.23,0.0,1.01,0.37,-0.6,1094.9,-0.84,-1.01,Long Unwinding,0.74,,,False,"Long Unwinding today (price -0.8%, OI -1.0%); NBFC tailwind: US10Y -14.5bp in 5d; BANKNIFTY beating Nifty by 1.1% (20d); Underperforming Nifty by 1.2%; PCR 0.74"
+2026-12-15,GMRAIRPORT,INFRA_LOGISTICS,0.49,1,1,0.0,0.0,0.44,0.0,0.07,93.62,0.5,-0.23,Neutral,0.59,,,False,INFRA_LOGISTICS tailwind: US10Y -14.5bp in 5d; PCR 0.59
+2026-12-15,KARURVYSYA,UNMAPPED,0.47,1,1,0.0,0.0,0.0,0.0,0.62,322.55,1.61,-0.25,Neutral,0.67,,,False,Outperforming Nifty by 1.2%; PCR 0.67
+2026-12-15,INDUSINDBK,BANKS,0.47,2,3,0.0,0.0,0.93,0.37,-0.86,971.85,-1.37,0.17,Neutral,0.64,,,False,BANKS tailwind: US10Y -14.5bp in 5d; BANKNIFTY beating Nifty by 1.1% (20d); Underperforming Nifty by 1.7%; PCR 0.64
+2026-12-15,PNB,PSU_BANKS,0.46,1,2,0.0,0.0,0.71,-0.8,0.2,145.94,0.75,0.24,Neutral,0.49,,,False,PSU_BANKS tailwind: US10Y -14.5bp in 5d; NIFTY_PSU_BANK lagging Nifty by 2.4% (20d); PCR 0.49
+2026-12-15,GRASIM,CEMENT,0.4,1,1,0.0,0.0,0.3,0.0,0.14,3160.0,0.64,0.72,Neutral,0.66,,,False,CEMENT tailwind: BRENT -8.2% in 5d; PCR 0.66
+2026-12-15,INDUSTOWER,TELECOM,0.38,1,1,0.0,0.0,0.0,0.0,0.51,382.15,1.37,-0.91,Neutral,0.59,,,False,Outperforming Nifty by 1.0%; PCR 0.59
+2026-12-15,DABUR,FMCG,0.3,1,1,0.0,0.0,0.31,0.19,-0.14,398.75,0.09,0.35,Neutral,0.5,,,False,FMCG tailwind: BRENT -8.2% in 5d; PCR 0.50
+2026-12-15,HINDUNILVR,FMCG,0.3,1,1,0.0,0.0,0.31,0.19,-0.14,2183.7,0.08,-0.62,Neutral,0.56,,,False,FMCG tailwind: BRENT -8.2% in 5d; PCR 0.56
+2026-12-15,BRITANNIA,FMCG,0.24,1,1,0.0,0.0,0.31,0.19,-0.22,4894.7,-0.08,0.17,Neutral,0.63,,,False,FMCG tailwind: BRENT -8.2% in 5d; PCR 0.63
+2026-12-15,UNITDSPR,FMCG,0.24,1,1,0.0,0.0,0.31,0.19,-0.22,1431.0,-0.08,-0.25,Neutral,0.65,,,False,FMCG tailwind: BRENT -8.2% in 5d; PCR 0.65
+2026-12-15,ADANIPOWER,UNMAPPED,0.18,0,0,0.0,0.0,0.0,0.0,0.24,192.75,0.84,-0.34,Neutral,0.44,,,False,PCR 0.44
+2026-12-15,FORCEMOT,UNMAPPED,0.15,0,0,0.18,0.0,0.0,0.0,-0.04,25770.0,0.29,-1.71,Short Covering,0.85,,,False,"Short Covering today (price +0.3%, OI -1.7%); PCR 0.85"
+2026-12-15,ICICIGI,INSURANCE,0.14,1,2,0.0,0.0,0.44,0.0,-0.4,1669.2,-0.45,-0.14,Neutral,0.68,,,False,INSURANCE tailwind: US10Y -14.5bp in 5d; PCR 0.68
+2026-12-15,SHREECEM,CEMENT,0.12,1,1,0.0,0.0,0.3,0.0,-0.24,23845.0,-0.13,4.57,Neutral,0.39,,,False,CEMENT tailwind: BRENT -8.2% in 5d; PCR 0.39
+2026-12-15,NBCC,INFRA_LOGISTICS,0.12,1,2,0.0,0.0,0.44,0.0,-0.43,74.11,-0.5,-0.11,Neutral,0.38,,,False,INFRA_LOGISTICS tailwind: US10Y -14.5bp in 5d; PCR 0.38
+2026-12-15,SBIN,PSU_BANKS,0.11,1,3,0.0,0.0,0.71,-0.8,-0.26,1125.5,-0.17,1.14,Neutral,0.62,,,False,PSU_BANKS tailwind: US10Y -14.5bp in 5d; NIFTY_PSU_BANK lagging Nifty by 2.4% (20d); PCR 0.62
+2026-12-15,ITC,FMCG,0.09,1,2,0.0,0.0,0.31,0.19,-0.42,299.3,-0.48,-0.26,Neutral,0.45,,,False,FMCG tailwind: BRENT -8.2% in 5d; PCR 0.45
+2026-12-15,ULTRACEMCO,CEMENT,0.07,1,2,0.0,0.0,0.3,0.0,-0.3,12182.0,-0.25,0.26,Neutral,0.51,,,False,CEMENT tailwind: BRENT -8.2% in 5d; PCR 0.51
+2026-12-15,CANBK,PSU_BANKS,0.04,1,3,0.0,0.0,0.71,-0.8,-0.36,130.68,-0.35,0.55,Neutral,0.54,,,False,PSU_BANKS tailwind: US10Y -14.5bp in 5d; NIFTY_PSU_BANK lagging Nifty by 2.4% (20d); PCR 0.54
+2026-12-15,NAVINFLUOR,UNMAPPED,0.04,0,0,0.0,0.0,0.0,0.0,0.05,11773.0,0.47,0.37,Neutral,0.66,,,False,PCR 0.66
+2026-12-15,LTM,UNMAPPED,0.03,0,0,0.0,0.0,0.0,0.0,0.04,4472.8,0.44,0.09,Neutral,0.67,,,False,PCR 0.67
+2026-12-15,DMART,CONSUMER,0.03,1,2,0.0,0.0,0.36,0.0,-0.44,3500.7,-0.53,-0.14,Neutral,0.65,,,False,CONSUMER tailwind: US10Y -14.5bp in 5d; PCR 0.65
+2026-12-15,CHOLAFIN,NBFC,0.02,2,4,-0.7,0.0,1.01,0.37,-0.64,1761.5,-0.92,2.13,Short Buildup,0.66,,,False,"Short Buildup today (price -0.9%, OI +2.1%); NBFC tailwind: US10Y -14.5bp in 5d; BANKNIFTY beating Nifty by 1.1% (20d); Underperforming Nifty by 1.3%; PCR 0.66"
+2026-12-15,ASTRAL,UNMAPPED,-0.02,0,0,0.0,0.0,0.0,0.0,-0.03,1235.3,0.3,-0.21,Neutral,0.54,,,False,PCR 0.54
+2026-12-15,RVNL,INFRA_LOGISTICS,-0.05,1,2,0.0,0.0,0.44,0.0,-0.65,183.51,-0.94,0.8,Neutral,0.42,,,False,INFRA_LOGISTICS tailwind: US10Y -14.5bp in 5d; Underperforming Nifty by 1.3%; PCR 0.42
+2026-12-15,BHARTIARTL,TELECOM,-0.08,0,0,0.0,0.0,0.0,0.0,-0.1,2018.7,0.15,0.26,Neutral,0.49,,,False,PCR 0.49
+2026-12-15,SAGILITY,UNMAPPED,-0.11,0,0,0.0,0.0,0.0,0.0,-0.14,44.41,0.07,0.04,Neutral,0.41,,,False,PCR 0.41
+2026-12-15,MFSL,UNMAPPED,-0.11,0,0,0.0,0.0,0.0,0.0,-0.15,1420.5,0.06,0.65,Neutral,0.58,,,False,PCR 0.58
+2026-12-15,JSWENERGY,POWER,-0.11,1,2,0.2,0.0,0.33,-1.4,0.09,498.8,0.53,-1.16,Short Covering,0.82,,,False,"Short Covering today (price +0.5%, OI -1.2%); POWER tailwind: US10Y -14.5bp in 5d; NIFTY_ENERGY lagging Nifty by 4.2% (20d); PCR 0.82"
+2026-12-15,GVT&D,UNMAPPED,-0.12,0,0,0.0,0.0,0.0,0.0,-0.16,4112.0,0.03,1.28,Neutral,0.33,,,False,PCR 0.33
+2026-12-15,OBEROIRLTY,REALTY,-0.13,2,4,-0.76,0.0,0.88,0.82,-0.88,1876.1,-1.39,1.68,Short Buildup,0.75,,,False,"Short Buildup today (price -1.4%, OI +1.7%); REALTY tailwind: US10Y -14.5bp in 5d; NIFTY_REALTY beating Nifty by 2.5% (20d); Underperforming Nifty by 1.8%; PCR 0.75"
+2026-12-15,HYUNDAI,UNMAPPED,-0.13,0,0,0.0,0.0,0.0,0.0,-0.17,1972.3,0.02,0.74,Neutral,0.46,,,False,PCR 0.46
+2026-12-15,COALINDIA,UNMAPPED,-0.14,0,0,0.0,0.0,0.0,0.0,-0.18,387.45,0.0,-0.96,Neutral,0.42,,,False,PCR 0.42
+2026-12-15,TECHM,IT,-0.15,1,4,0.52,0.0,-1.23,0.47,0.44,964.55,1.24,-3.45,Short Covering,0.69,,,False,"Short Covering today (price +1.2%, OI -3.5%); IT headwind: NASDAQ -2.2% in 5d; IT headwind: USDINR -0.6% in 5d; NIFTY_IT beating Nifty by 1.4% (20d); PCR 0.69"
+2026-12-15,POWERINDIA,UNMAPPED,-0.16,0,0,0.0,0.0,0.0,0.0,-0.21,30805.0,-0.06,-0.42,Neutral,0.64,,,False,PCR 0.64
+2026-12-15,DATAPATTNS,UNMAPPED,-0.2,1,1,0.0,0.0,0.0,0.0,-0.27,4672.2,-0.18,-0.72,Neutral,0.39,,,False,PCR 0.39
+2026-12-15,COCHINSHIP,UNMAPPED,-0.2,1,1,0.0,0.0,0.0,0.0,-0.26,1112.2,-0.16,0.48,Neutral,0.38,,,False,PCR 0.38
+2026-12-15,AMBUJACEM,CEMENT,-0.21,1,2,0.0,0.0,0.3,0.0,-0.68,361.05,-0.99,-0.31,Neutral,0.61,,,True,CEMENT tailwind: BRENT -8.2% in 5d; Underperforming Nifty by 1.4%; PCR 0.61
+2026-12-15,VBL,FMCG,-0.21,1,2,0.0,0.0,0.31,0.19,-0.82,416.0,-1.29,-0.12,Neutral,0.35,,,False,FMCG tailwind: BRENT -8.2% in 5d; Underperforming Nifty by 1.6%; PCR 0.35
+2026-12-15,ADANIENSOL,POWER,-0.27,1,2,0.0,0.0,0.33,-1.4,0.14,1341.6,0.63,-0.62,Neutral,0.52,,,False,POWER tailwind: US10Y -14.5bp in 5d; NIFTY_ENERGY lagging Nifty by 4.2% (20d); PCR 0.52
+2026-12-15,HCLTECH,IT,-0.29,1,3,0.59,0.0,-1.23,0.47,0.16,1534.6,0.68,2.03,Long Buildup,0.77,,,False,"Long Buildup today (price +0.7%, OI +2.0%); IT headwind: NASDAQ -2.2% in 5d; IT headwind: USDINR -0.6% in 5d; NIFTY_IT beating Nifty by 1.4% (20d); PCR 0.77"
+2026-12-15,ADANIENT,INFRA_LOGISTICS,-0.29,2,3,-0.42,0.0,0.44,0.0,-0.42,2462.4,-0.47,1.51,Short Buildup,0.54,,,False,"Short Buildup today (price -0.5%, OI +1.5%); INFRA_LOGISTICS tailwind: US10Y -14.5bp in 5d; PCR 0.54"
+2026-12-15,PAYTM,CONSUMER,-0.32,2,3,-0.41,0.0,0.36,0.0,-0.36,1650.8,-0.37,1.82,Short Buildup,0.47,,,False,"Short Buildup today (price -0.4%, OI +1.8%); CONSUMER tailwind: US10Y -14.5bp in 5d; PCR 0.47"
+2026-12-15,ADANIGREEN,POWER,-0.47,1,2,0.0,0.0,0.33,-1.4,-0.14,1146.8,0.09,-0.48,Neutral,0.51,,,False,POWER tailwind: US10Y -14.5bp in 5d; NIFTY_ENERGY lagging Nifty by 4.2% (20d); PCR 0.51
+2026-12-15,MOTILALOFS,UNMAPPED,-0.5,1,1,-0.25,0.0,0.0,0.0,-0.34,1307.2,-0.31,-3.2,Long Unwinding,0.55,,,False,"Long Unwinding today (price -0.3%, OI -3.2%); PCR 0.55"
+2026-12-15,NHPC,POWER,-0.5,1,2,0.0,0.0,0.33,-1.4,-0.18,76.84,0.01,-0.04,Neutral,0.52,,,False,POWER tailwind: US10Y -14.5bp in 5d; NIFTY_ENERGY lagging Nifty by 4.2% (20d); PCR 0.52
+2026-12-15,CONCOR,INFRA_LOGISTICS,-0.53,2,3,-0.58,0.0,0.44,0.0,-0.52,401.05,-0.69,1.95,Short Buildup,0.6,,,False,"Short Buildup today (price -0.7%, OI +1.9%); INFRA_LOGISTICS tailwind: US10Y -14.5bp in 5d; Underperforming Nifty by 1.0%; PCR 0.60"
+2026-12-15,GODFRYPHLP,UNMAPPED,-0.56,2,2,-0.3,0.0,0.0,0.0,-0.34,1706.6,-0.32,1.17,Short Buildup,0.44,,,False,"Short Buildup today (price -0.3%, OI +1.2%); PCR 0.44"
+2026-12-15,MUTHOOTFIN,GOLD_FINANCE,-0.6,1,1,0.0,0.0,-0.7,0.0,0.14,2493.2,0.63,0.09,Neutral,0.56,,,False,GOLD_FINANCE headwind: GOLD -2.7% in 5d; PCR 0.56
+2026-12-15,NTPC,POWER,-0.62,2,3,0.0,0.0,0.33,-1.4,-0.33,319.1,-0.3,0.59,Neutral,0.46,,,False,POWER tailwind: US10Y -14.5bp in 5d; NIFTY_ENERGY lagging Nifty by 4.2% (20d); PCR 0.46
+2026-12-15,INDHOTEL,CONSUMER,-0.65,2,3,-0.69,0.0,0.36,0.0,-0.42,913.65,-0.49,3.86,Short Buildup,0.56,,,False,"Short Buildup today (price -0.5%, OI +3.9%); CONSUMER tailwind: US10Y -14.5bp in 5d; PCR 0.56"
+2026-12-15,TCS,IT,-0.66,1,3,0.0,0.0,-1.23,0.47,0.44,2647.0,1.25,-0.79,Neutral,0.71,,,False,IT headwind: NASDAQ -2.2% in 5d; IT headwind: USDINR -0.6% in 5d; NIFTY_IT beating Nifty by 1.4% (20d); PCR 0.71
+2026-12-15,BANDHANBNK,BANKS,-0.67,2,4,-0.9,0.0,0.93,0.37,-1.18,155.38,-1.99,1.63,Short Buildup,0.5,,,False,"Short Buildup today (price -2.0%, OI +1.6%); BANKS tailwind: US10Y -14.5bp in 5d; BANKNIFTY beating Nifty by 1.1% (20d); Underperforming Nifty by 2.4%; PCR 0.50"
+2026-12-15,WAAREEENER,POWER,-0.67,2,3,0.0,0.0,0.33,-1.4,-0.4,2363.7,-0.43,0.71,Neutral,0.49,,,False,POWER tailwind: US10Y -14.5bp in 5d; NIFTY_ENERGY lagging Nifty by 4.2% (20d); PCR 0.49
+2026-12-15,POLICYBZR,CONSUMER,-0.71,1,2,0.0,0.0,0.36,0.0,-1.42,1204.8,-2.49,0.39,Neutral,0.66,,,False,CONSUMER tailwind: US10Y -14.5bp in 5d; Underperforming Nifty by 2.9%; PCR 0.66
+2026-12-15,KPITTECH,IT,-0.74,1,3,0.0,0.0,-1.23,0.47,0.34,551.15,1.03,-0.68,Neutral,0.51,,,False,IT headwind: NASDAQ -2.2% in 5d; IT headwind: USDINR -0.6% in 5d; NIFTY_IT beating Nifty by 1.4% (20d); PCR 0.51
+2026-12-15,PERSISTENT,IT,-0.76,1,3,0.0,0.0,-1.23,0.47,0.31,6442.5,0.98,0.57,Neutral,0.74,,,False,IT headwind: NASDAQ -2.2% in 5d; IT headwind: USDINR -0.6% in 5d; NIFTY_IT beating Nifty by 1.4% (20d); PCR 0.74
+2026-12-15,TATAPOWER,POWER,-0.77,2,3,-0.16,0.0,0.33,-1.4,-0.32,327.65,-0.29,-1.38,Long Unwinding,0.57,,,False,"Long Unwinding today (price -0.3%, OI -1.4%); POWER tailwind: US10Y -14.5bp in 5d; NIFTY_ENERGY lagging Nifty by 4.2% (20d); PCR 0.57"
+2026-12-15,ADANIPORTS,INFRA_LOGISTICS,-0.79,2,3,-0.74,0.0,0.44,0.0,-0.65,1847.5,-0.94,2.35,Short Buildup,0.57,,,False,"Short Buildup today (price -0.9%, OI +2.4%); INFRA_LOGISTICS tailwind: US10Y -14.5bp in 5d; Underperforming Nifty by 1.3%; PCR 0.57"
+2026-12-15,OFSS,IT,-0.83,1,2,0.0,0.0,-1.23,0.47,0.22,9564.0,0.8,-0.14,Neutral,0.62,,,False,IT headwind: NASDAQ -2.2% in 5d; IT headwind: USDINR -0.6% in 5d; NIFTY_IT beating Nifty by 1.4% (20d); PCR 0.62
+2026-12-15,SUPREMEIND,UNMAPPED,-0.86,2,2,-0.48,0.0,0.0,0.0,-0.5,3014.7,-0.63,1.5,Short Buildup,0.67,,,False,"Short Buildup today (price -0.6%, OI +1.5%); PCR 0.67"
+2026-12-15,ANGELONE,CAPITAL_MARKETS,-0.88,1,1,0.0,0.0,-0.22,0.0,-0.88,401.65,-1.39,-0.13,Neutral,0.69,,,False,Underperforming Nifty by 1.8%; PCR 0.69
+2026-12-15,BSE,CAPITAL_MARKETS,-0.89,1,1,0.0,0.0,-0.22,0.0,-0.9,4058.0,-1.43,0.1,Neutral,0.64,,,False,Underperforming Nifty by 1.8%; PCR 0.64
+2026-12-15,COFORGE,IT,-0.89,1,2,0.0,0.0,-1.23,0.47,0.14,2290.2,0.63,0.85,Neutral,0.78,,,False,IT headwind: NASDAQ -2.2% in 5d; IT headwind: USDINR -0.6% in 5d; NIFTY_IT beating Nifty by 1.4% (20d); PCR 0.78
+2026-12-15,MANAPPURAM,GOLD_FINANCE,-0.95,2,2,0.0,0.0,-0.7,0.0,-0.34,257.1,-0.31,-0.72,Neutral,0.53,,,True,GOLD_FINANCE headwind: GOLD -2.7% in 5d; PCR 0.53
+2026-12-15,HDFCAMC,CAPITAL_MARKETS,-0.97,1,1,0.0,0.0,-0.22,0.0,-1.0,2714.8,-1.64,0.22,Neutral,0.57,,,False,Underperforming Nifty by 2.0%; PCR 0.57
+2026-12-15,POWERGRID,POWER,-1.09,2,3,0.0,0.0,0.33,-1.4,-0.96,263.15,-1.55,0.92,Neutral,0.38,,,False,POWER tailwind: US10Y -14.5bp in 5d; NIFTY_ENERGY lagging Nifty by 4.2% (20d); Underperforming Nifty by 1.9%; PCR 0.38
+2026-12-15,UPL,PAINTS_CHEMICALS,-1.1,2,3,-0.67,0.0,0.83,0.0,-1.68,514.15,-2.99,-2.4,Long Unwinding,0.48,,,False,"Long Unwinding today (price -3.0%, OI -2.4%); PAINTS_CHEMICALS tailwind: BRENT -8.2% in 5d; Underperforming Nifty by 3.4%; PCR 0.48"
+2026-12-15,PRESTIGE,REALTY,-1.17,2,4,-1.49,0.0,0.88,0.82,-1.3,1749.8,-2.23,3.98,Short Buildup,0.59,,,False,"Short Buildup today (price -2.2%, OI +4.0%); REALTY tailwind: US10Y -14.5bp in 5d; NIFTY_REALTY beating Nifty by 2.5% (20d); Underperforming Nifty by 2.6%; PCR 0.59"
+2026-12-15,TATAELXSI,IT,-1.18,2,3,0.0,0.0,-1.23,0.47,-0.25,3780.0,-0.14,0.55,Neutral,0.41,,,False,IT headwind: NASDAQ -2.2% in 5d; IT headwind: USDINR -0.6% in 5d; NIFTY_IT beating Nifty by 1.4% (20d); PCR 0.41
+2026-12-15,WIPRO,IT,-1.22,2,3,0.0,0.0,-1.23,0.47,-0.3,196.14,-0.23,-2.58,Neutral,0.64,,,False,IT headwind: NASDAQ -2.2% in 5d; IT headwind: USDINR -0.6% in 5d; NIFTY_IT beating Nifty by 1.4% (20d); PCR 0.64
+2026-12-15,PAGEIND,UNMAPPED,-1.23,2,2,-0.7,0.0,0.0,0.0,-0.72,31400.0,-1.07,1.81,Short Buildup,0.42,,,False,"Short Buildup today (price -1.1%, OI +1.8%); Underperforming Nifty by 1.4%; PCR 0.42"
+2026-12-15,CDSL,CAPITAL_MARKETS,-1.26,2,2,-0.57,0.0,-0.22,0.0,-0.62,1420.4,-0.89,1.46,Short Buildup,0.58,,,False,"Short Buildup today (price -0.9%, OI +1.5%); Underperforming Nifty by 1.2%; PCR 0.58"
+2026-12-15,RELIANCE,OIL_GAS,-1.49,3,3,0.0,0.0,-0.38,-1.4,-0.54,1276.3,-0.73,0.0,Neutral,0.42,,,False,NIFTY_ENERGY lagging Nifty by 4.2% (20d); Underperforming Nifty by 1.1%; PCR 0.42
+2026-12-15,PREMIERENE,POWER,-1.61,3,4,-0.76,0.0,0.33,-1.4,-0.63,793.05,-0.9,2.59,Short Buildup,0.27,,,False,"Short Buildup today (price -0.9%, OI +2.6%); POWER tailwind: US10Y -14.5bp in 5d; NIFTY_ENERGY lagging Nifty by 4.2% (20d); Underperforming Nifty by 1.3%; PCR 0.27"
+2026-12-15,ANANDRATHI,UNMAPPED,-1.66,2,2,-1.17,0.0,0.0,0.0,-0.66,2421.4,-0.96,5.66,Short Buildup,0.73,,,False,"Short Buildup today (price -1.0%, OI +5.7%); Underperforming Nifty by 1.3%; PCR 0.73"
+2026-12-15,INFY,IT,-1.67,2,3,0.0,0.0,-1.23,0.47,-0.9,1171.2,-1.45,0.22,Neutral,0.52,,,False,IT headwind: NASDAQ -2.2% in 5d; IT headwind: USDINR -0.6% in 5d; NIFTY_IT beating Nifty by 1.4% (20d); Underperforming Nifty by 1.8%; PCR 0.52
+2026-12-15,CUB,UNMAPPED,-1.74,2,2,-0.84,0.0,0.0,0.0,-1.19,203.34,-2.02,1.41,Short Buildup,0.35,,,False,"Short Buildup today (price -2.0%, OI +1.4%); Underperforming Nifty by 2.4%; PCR 0.35"
+2026-12-15,OIL,OIL_UPSTREAM,-1.93,3,3,0.0,0.0,-1.04,-1.4,-0.26,423.3,-0.15,4.24,Neutral,0.66,,,False,OIL_UPSTREAM headwind: BRENT -8.2% in 5d; NIFTY_ENERGY lagging Nifty by 4.2% (20d); PCR 0.66
+2026-12-15,ONGC,OIL_UPSTREAM,-1.97,3,3,0.0,0.0,-1.04,-1.4,-0.31,218.73,-0.26,-0.4,Neutral,0.39,,,False,OIL_UPSTREAM headwind: BRENT -8.2% in 5d; NIFTY_ENERGY lagging Nifty by 4.2% (20d); PCR 0.39
+2026-12-15,CAMS,CAPITAL_MARKETS,-2.1,2,2,-0.98,0.0,-0.22,0.0,-1.19,749.95,-2.02,1.92,Short Buildup,0.51,,,False,"Short Buildup today (price -2.0%, OI +1.9%); Underperforming Nifty by 2.4%; PCR 0.51"
+2026-12-15,360ONE,CAPITAL_MARKETS,-2.16,2,2,-1.25,0.0,-0.22,0.0,-0.92,1263.5,-1.49,4.17,Short Buildup,0.56,,,False,"Short Buildup today (price -1.5%, OI +4.2%); Underperforming Nifty by 1.9%; PCR 0.56"
+2026-12-15,NAM-INDIA,UNMAPPED,-2.42,2,2,-1.78,0.0,0.0,0.0,-0.86,1050.55,-1.35,9.4,Short Buildup,0.64,,,False,"Short Buildup today (price -1.4%, OI +9.4%); Underperforming Nifty by 1.7%; PCR 0.64"
+2026-12-15,PETRONET,OIL_GAS,-2.43,3,3,0.0,0.0,-0.38,-1.4,-1.8,333.85,-3.25,-0.68,Neutral,0.73,,,False,NIFTY_ENERGY lagging Nifty by 4.2% (20d); Underperforming Nifty by 3.6%; PCR 0.73
+2026-12-15,HINDZINC,METALS,-2.59,2,4,0.43,0.0,-2.08,-2.67,0.52,540.25,1.41,-2.07,Short Covering,0.71,,,False,"Short Covering today (price +1.4%, OI -2.1%); METALS headwind: COPPER -4.2% in 5d; METALS headwind: DXY +1.3% in 5d; NIFTY_METAL lagging Nifty by 8.0% (20d); Outperforming Nifty by 1.0%; PCR 0.71"
+2026-12-15,SYRMA,UNMAPPED,-3.04,2,2,-1.81,0.0,0.0,0.0,-1.64,1611.5,-2.92,4.47,Short Buildup,0.43,,,False,"Short Buildup today (price -2.9%, OI +4.5%); Underperforming Nifty by 3.3%; PCR 0.43"
+2026-12-15,VMM,UNMAPPED,-3.14,2,2,-1.76,0.0,0.0,0.0,-1.84,79.78,-3.31,3.75,Short Buildup,0.4,,,False,"Short Buildup today (price -3.3%, OI +3.8%); Underperforming Nifty by 3.7%; PCR 0.40"
+2026-12-15,NMDC,METALS,-3.22,2,3,0.0,0.0,-2.08,-2.67,0.26,66.58,0.88,-0.12,Neutral,0.47,,,False,METALS headwind: COPPER -4.2% in 5d; METALS headwind: DXY +1.3% in 5d; NIFTY_METAL lagging Nifty by 8.0% (20d); PCR 0.47
+2026-12-15,HINDALCO,METALS,-3.37,2,2,0.0,0.0,-2.08,-2.67,0.06,929.95,0.48,0.04,Neutral,0.47,,,False,METALS headwind: COPPER -4.2% in 5d; METALS headwind: DXY +1.3% in 5d; NIFTY_METAL lagging Nifty by 8.0% (20d); PCR 0.47
+2026-12-15,NATIONALUM,METALS,-3.37,2,2,0.0,0.0,-2.08,-2.67,0.06,298.35,0.49,0.23,Neutral,0.69,,,False,METALS headwind: COPPER -4.2% in 5d; METALS headwind: DXY +1.3% in 5d; NIFTY_METAL lagging Nifty by 8.0% (20d); PCR 0.69
+2026-12-15,MCX,CAPITAL_MARKETS,-3.48,2,2,-1.74,0.0,-0.22,0.0,-2.02,3976.1,-3.68,3.3,Short Buildup,0.56,,,False,"Short Buildup today (price -3.7%, OI +3.3%); Underperforming Nifty by 4.0%; PCR 0.56"
+2026-12-15,JSWSTEEL,METALS,-3.52,2,2,0.0,0.0,-2.08,-2.67,-0.14,1309.3,0.07,-0.52,Neutral,0.69,,,False,METALS headwind: COPPER -4.2% in 5d; METALS headwind: DXY +1.3% in 5d; NIFTY_METAL lagging Nifty by 8.0% (20d); PCR 0.69
+2026-12-15,APLAPOLLO,METALS,-3.54,2,2,0.0,0.0,-2.08,-2.67,-0.16,1600.0,0.03,-0.59,Neutral,0.67,,,False,METALS headwind: COPPER -4.2% in 5d; METALS headwind: DXY +1.3% in 5d; NIFTY_METAL lagging Nifty by 8.0% (20d); PCR 0.67
+2026-12-15,TATASTEEL,METALS,-3.61,3,3,0.0,0.0,-2.08,-2.67,-0.26,161.32,-0.15,-0.54,Neutral,0.42,,,False,METALS headwind: COPPER -4.2% in 5d; METALS headwind: DXY +1.3% in 5d; NIFTY_METAL lagging Nifty by 8.0% (20d); PCR 0.42
+2026-12-15,SAIL,METALS,-3.69,3,3,0.0,0.0,-2.08,-2.67,-0.37,157.37,-0.38,-0.97,Neutral,1.22,,,True,METALS headwind: COPPER -4.2% in 5d; METALS headwind: DXY +1.3% in 5d; NIFTY_METAL lagging Nifty by 8.0% (20d); PCR 1.22
+2026-12-15,VEDL,METALS,-3.75,3,3,0.0,0.0,-2.08,-2.67,-0.44,232.73,-0.53,0.44,Neutral,0.58,,,False,METALS headwind: COPPER -4.2% in 5d; METALS headwind: DXY +1.3% in 5d; NIFTY_METAL lagging Nifty by 8.0% (20d); PCR 0.58
+2026-12-15,ACUTAAS,UNMAPPED,-3.79,2,2,-2.87,0.0,0.0,0.0,-1.22,4217.1,-2.09,15.73,Short Buildup,0.52,,,False,"Short Buildup today (price -2.1%, OI +15.7%); Underperforming Nifty by 2.4%; PCR 0.52"
+2026-12-15,KFINTECH,CAPITAL_MARKETS,-3.89,2,2,-2.38,0.0,-0.22,0.0,-1.72,987.15,-3.09,7.31,Short Buildup,0.53,,,False,"Short Buildup today (price -3.1%, OI +7.3%); Underperforming Nifty by 3.4%; PCR 0.53"
+2026-12-15,RADICO,UNMAPPED,-3.93,2,2,-2.4,0.0,0.0,0.0,-2.04,4413.8,-3.73,6.18,Short Buildup,0.33,,,False,"Short Buildup today (price -3.7%, OI +6.2%); Underperforming Nifty by 4.1%; PCR 0.33"
+2026-12-15,JINDALSTEL,METALS,-4.06,4,4,-0.36,0.0,-2.08,-2.67,-0.38,1095.4,-0.39,1.37,Short Buildup,0.66,,,False,"Short Buildup today (price -0.4%, OI +1.4%); METALS headwind: COPPER -4.2% in 5d; METALS headwind: DXY +1.3% in 5d; NIFTY_METAL lagging Nifty by 8.0% (20d); PCR 0.66"
+2026-12-15,PATANJALI,FMCG,-4.84,2,3,-3.0,0.0,0.31,0.19,-3.0,328.25,-6.77,20.93,Short Buildup,0.65,,,False,"Short Buildup today (price -6.8%, OI +20.9%); FMCG tailwind: BRENT -8.2% in 5d; Underperforming Nifty by 7.1%; PCR 0.65"
+2026-12-15,GAIL,OIL_GAS,-6.33,4,4,-3.0,0.0,-0.38,-1.4,-3.0,188.1,-5.87,9.24,Short Buildup,0.41,,,False,"Short Buildup today (price -5.9%, OI +9.2%); NIFTY_ENERGY lagging Nifty by 4.2% (20d); Underperforming Nifty by 6.2%; PCR 0.41"
