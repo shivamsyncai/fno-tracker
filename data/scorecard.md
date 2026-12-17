@@ -1,4 +1,4 @@
-# Scorecard — data up to 2026-12-16
+# Scorecard — data up to 2026-12-17
 
 > ⚠️ Only 0 shortlist signals have 5 sessions of results so far. Below ~50, these numbers are mostly noise — keep collecting.
 
