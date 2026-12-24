@@ -1,6 +1,4 @@
-# Scorecard — data up to 2026-12-23
-
-> ⚠️ Only 43 shortlist signals have 5 sessions of results so far. Below ~50, these numbers are mostly noise — keep collecting.
+# Scorecard — data up to 2026-12-24
 
 How to read: **hit rate** = % of calls that moved the right way. **avg_ret** = average move in the call's direction. **alpha** = that move minus Nifty's. A real edge shows up as the SHORTLIST beating the BASELINE, and high-score calls beating low-score ones, consistently over months.
 
@@ -10,14 +8,14 @@ Caution: the same stock often appears on several days in a row, so its outcomes 
 
 | group | n | hit_rate_% | avg_ret_% | ±_stderr | avg_alpha_% |
 |---|---|---|---|---|---|
-| SHORTLIST (all) | 43 | 55.8 | -0.06 | 0.63 | -0.1 |
-| BASELINE (raw buildups) | 42 | 50.0 | 0.66 | 0.69 | 0.66 |
-|   BULLISH | 21 | 42.9 | -0.94 | 0.91 | 0.28 |
-|   BEARISH | 21 | 66.7 | 0.67 | 0.88 | -0.55 |
+| SHORTLIST (all) | 57 | 49.1 | -0.3 | 0.52 | -0.33 |
+| BASELINE (raw buildups) | 56 | 50.0 | 0.49 | 0.55 | 0.49 |
+|   BULLISH | 28 | 35.7 | -1.3 | 0.7 | -0.02 |
+|   BEARISH | 28 | 60.7 | 0.58 | 0.74 | -0.71 |
 |   DIVERGENCE | 1 | 100.0 | 3.02 |  | 1.6 |
-|   high score | 5 | 60.0 | -0.41 | 1.19 | -0.74 |
-|   mid score | 15 | 40.0 | -0.35 | 1.09 | 0.12 |
-|   low score | 23 | 65.2 | 0.2 | 0.92 | -0.1 |
+|   high score | 6 | 50.0 | -0.6 | 0.99 | -0.63 |
+|   mid score | 16 | 37.5 | -0.75 | 0.79 | -0.24 |
+|   low score | 35 | 54.3 | -0.05 | 0.75 | -0.32 |
 
 ## 10-session outcomes
 
