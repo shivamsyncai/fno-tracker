@@ -1,15 +1,15 @@
 series,group,as_of,value,unit_chg,chg_1d,chg_5d,chg_20d,above_50dma,pctile_1y
-ALUMINIUM,FX & Commodities,2026-12-28,2500.75,%,-8.58,-14.62,-11.39,False,0
+ALUMINIUM,FX & Commodities,2026-12-28,2520.0,%,-7.88,-13.96,-10.71,False,0
 BANKNIFTY,India,2026-12-24,62977.1016,%,-0.02,-0.95,-0.88,True,88
-BRENT,FX & Commodities,2026-12-28,88.07,%,-3.01,-2.17,-7.72,False,48
+BRENT,FX & Commodities,2026-12-28,88.02,%,-3.06,-2.22,-7.77,False,48
 CHINA_LARGECAP,Global,2026-12-28,31.42,%,-1.1,2.68,-1.78,False,11
-COPPER,FX & Commodities,2026-12-28,5.48,%,0.46,1.8,-0.67,False,16
-DXY,Global,2026-12-28,106.422,%,0.34,0.12,2.32,True,98
-GOLD,FX & Commodities,2026-12-28,3616.5,%,-0.83,-1.67,-0.63,False,6
+COPPER,FX & Commodities,2026-12-28,5.486,%,0.57,1.91,-0.56,False,17
+DXY,Global,2026-12-28,106.358,%,0.28,0.06,2.26,True,97
+GOLD,FX & Commodities,2026-12-28,3616.3999,%,-0.83,-1.67,-0.64,False,6
 HANG_SENG,Global,2026-12-24,22697.4102,%,0.46,3.77,2.12,False,14
 INDIA_VIX,India,2026-12-24,12.66,%,-3.14,-10.59,-24.82,False,19
 NASDAQ,Global,2026-12-28,25090.6309,%,-0.38,0.81,3.98,True,63
-NAT_GAS,FX & Commodities,2026-12-28,2.77,%,-19.57,-22.43,-20.65,False,5
+NAT_GAS,FX & Commodities,2026-12-28,2.754,%,-20.03,-22.88,-21.11,False,5
 NIFTY,India,2026-12-24,25280.4004,%,-0.96,-1.48,-2.33,True,74
 NIFTY_AUTO,Sector,2026-12-24,27921.1504,%,-1.63,-1.81,-2.45,True,71
 NIFTY_ENERGY,Sector,2026-12-24,36057.3008,%,-0.42,-1.08,-2.23,False,35
