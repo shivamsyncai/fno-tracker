@@ -1,1 +1,3 @@
-Not enough history yet — first results appear ~10 trading days after the first shortlist.
+Shortlist (10 sessions): 15 calls, hit 66.7%, avg -5.00%, alpha -5.17
+Baseline (10 sessions): 14 calls, hit 78.6%, avg -4.42%
+(only 15 calls so far — too few to trust)
