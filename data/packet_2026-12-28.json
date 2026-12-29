@@ -1,0 +1,918 @@
+{
+  "date": "2026-12-28",
+  "history_days": 10,
+  "market_regime": {
+    "NIFTY": {
+      "value": 25280.4004,
+      "chg_1d": -0.96,
+      "chg_5d": -1.48,
+      "chg_20d": -2.33,
+      "above_50dma": "1",
+      "pctile_1y": 74.0
+    },
+    "BANKNIFTY": {
+      "value": 62977.1016,
+      "chg_1d": -0.02,
+      "chg_5d": -0.95,
+      "chg_20d": -0.88,
+      "above_50dma": "1",
+      "pctile_1y": 88.0
+    },
+    "INDIA_VIX": {
+      "value": 12.66,
+      "chg_1d": -3.14,
+      "chg_5d": -10.59,
+      "chg_20d": -24.82,
+      "above_50dma": "0",
+      "pctile_1y": 19.0
+    },
+    "USDINR": {
+      "value": 92.8391,
+      "chg_1d": -0.01,
+      "chg_5d": 0.59,
+      "chg_20d": 0.42,
+      "above_50dma": "0",
+      "pctile_1y": 42.0
+    },
+    "BRENT": {
+      "value": 88.07,
+      "chg_1d": -3.01,
+      "chg_5d": -2.17,
+      "chg_20d": -7.72,
+      "above_50dma": "0",
+      "pctile_1y": 48.0
+    },
+    "US10Y": {
+      "value": 5.036,
+      "chg_1d": 0.8,
+      "chg_5d": 5.7,
+      "chg_20d": 10.0,
+      "above_50dma": "1",
+      "pctile_1y": 80.0
+    },
+    "DXY": {
+      "value": 106.422,
+      "chg_1d": 0.34,
+      "chg_5d": 0.12,
+      "chg_20d": 2.32,
+      "above_50dma": "1",
+      "pctile_1y": 98.0
+    },
+    "FII_index_futures": {
+      "date": "2026-12-28",
+      "net": -116003,
+      "long_pct": 23.7,
+      "net_chg_1d": -4746,
+      "net_chg_5d": -21058
+    }
+  },
+  "macro_drivers_5d": {
+    "ALUMINIUM": {
+      "z": -3.63,
+      "chg_5d": -14.62,
+      "unit": "%"
+    },
+    "BANKNIFTY": {
+      "z": -0.36,
+      "chg_5d": -0.95,
+      "unit": "%"
+    },
+    "BRENT": {
+      "z": -0.28,
+      "chg_5d": -2.17,
+      "unit": "%"
+    },
+    "CHINA_LARGECAP": {
+      "z": 0.95,
+      "chg_5d": 2.68,
+      "unit": "%"
+    },
+    "COPPER": {
+      "z": 0.5,
+      "chg_5d": 1.8,
+      "unit": "%"
+    },
+    "DXY": {
+      "z": 0.16,
+      "chg_5d": 0.12,
+      "unit": "%"
+    },
+    "GOLD": {
+      "z": -0.43,
+      "chg_5d": -1.67,
+      "unit": "%"
+    },
+    "HANG_SENG": {
+      "z": 1.49,
+      "chg_5d": 3.77,
+      "unit": "%"
+    },
+    "INDIA_VIX": {
+      "z": -0.85,
+      "chg_5d": -10.59,
+      "unit": "%"
+    },
+    "NASDAQ": {
+      "z": 0.27,
+      "chg_5d": 0.81,
+      "unit": "%"
+    },
+    "NAT_GAS": {
+      "z": -1.53,
+      "chg_5d": -22.43,
+      "unit": "%"
+    },
+    "NIFTY": {
+      "z": -0.7,
+      "chg_5d": -1.48,
+      "unit": "%"
+    },
+    "NIFTY_AUTO": {
+      "z": -0.57,
+      "chg_5d": -1.81,
+      "unit": "%"
+    },
+    "NIFTY_ENERGY": {
+      "z": -0.45,
+      "chg_5d": -1.08,
+      "unit": "%"
+    },
+    "NIFTY_FMCG": {
+      "z": -1.15,
+      "chg_5d": -2.68,
+      "unit": "%"
+    },
+    "NIFTY_IT": {
+      "z": -0.53,
+      "chg_5d": -2.09,
+      "unit": "%"
+    },
+    "NIFTY_METAL": {
+      "z": -0.5,
+      "chg_5d": -1.55,
+      "unit": "%"
+    },
+    "NIFTY_PHARMA": {
+      "z": 0.38,
+      "chg_5d": 0.79,
+      "unit": "%"
+    },
+    "NIFTY_PSU_BANK": {
+      "z": -0.18,
+      "chg_5d": -0.61,
+      "unit": "%"
+    },
+    "NIFTY_REALTY": {
+      "z": -0.76,
+      "chg_5d": -3.3,
+      "unit": "%"
+    },
+    "SP500": {
+      "z": 0.77,
+      "chg_5d": 1.61,
+      "unit": "%"
+    },
+    "US10Y": {
+      "z": 0.57,
+      "chg_5d": 5.7,
+      "unit": "bp"
+    },
+    "USDINR": {
+      "z": 0.69,
+      "chg_5d": 0.59,
+      "unit": "%"
+    },
+    "US_VIX": {
+      "z": -0.7,
+      "chg_5d": -11.27,
+      "unit": "%"
+    }
+  },
+  "sectors": {
+    "METALS": {
+      "macro": -1.1,
+      "momentum": -0.08,
+      "index": "NIFTY_METAL",
+      "index_vs_nifty_20d": -0.25,
+      "drivers": [
+        {
+          "series": "ALUMINIUM",
+          "contribution": -1.82,
+          "chg_5d": -14.62,
+          "unit": "%"
+        },
+        {
+          "series": "CHINA_LARGECAP",
+          "contribution": 0.48,
+          "chg_5d": 2.68,
+          "unit": "%"
+        }
+      ]
+    },
+    "IT": {
+      "macro": 0.91,
+      "momentum": -1.02,
+      "index": "NIFTY_IT",
+      "index_vs_nifty_20d": -3.07,
+      "drivers": [
+        {
+          "series": "USDINR",
+          "contribution": 0.48,
+          "chg_5d": 0.59,
+          "unit": "%"
+        },
+        {
+          "series": "NASDAQ",
+          "contribution": 0.22,
+          "chg_5d": 0.81,
+          "unit": "%"
+        }
+      ]
+    },
+    "CAPITAL_MARKETS": {
+      "macro": -0.59,
+      "momentum": 0.0,
+      "index": null,
+      "index_vs_nifty_20d": null,
+      "drivers": [
+        {
+          "series": "NIFTY",
+          "contribution": -0.42,
+          "chg_5d": -1.48,
+          "unit": "%"
+        },
+        {
+          "series": "INDIA_VIX",
+          "contribution": -0.17,
+          "chg_5d": -10.59,
+          "unit": "%"
+        }
+      ]
+    },
+    "PHARMA": {
+      "macro": 0.48,
+      "momentum": 3.0,
+      "index": "NIFTY_PHARMA",
+      "index_vs_nifty_20d": 10.53,
+      "drivers": [
+        {
+          "series": "USDINR",
+          "contribution": 0.48,
+          "chg_5d": 0.59,
+          "unit": "%"
+        }
+      ]
+    },
+    "GOLD_FINANCE": {
+      "macro": -0.43,
+      "momentum": 0.0,
+      "index": null,
+      "index_vs_nifty_20d": null,
+      "drivers": [
+        {
+          "series": "GOLD",
+          "contribution": -0.43,
+          "chg_5d": -1.67,
+          "unit": "%"
+        }
+      ]
+    },
+    "CEMENT": {
+      "macro": 0.42,
+      "momentum": 0.0,
+      "index": null,
+      "index_vs_nifty_20d": null,
+      "drivers": [
+        {
+          "series": "NAT_GAS",
+          "contribution": 0.31,
+          "chg_5d": -22.43,
+          "unit": "%"
+        },
+        {
+          "series": "BRENT",
+          "contribution": 0.11,
+          "chg_5d": -2.17,
+          "unit": "%"
+        }
+      ]
+    },
+    "OIL_GAS": {
+      "macro": 0.4,
+      "momentum": 0.03,
+      "index": "NIFTY_ENERGY",
+      "index_vs_nifty_20d": 0.1,
+      "drivers": [
+        {
+          "series": "NAT_GAS",
+          "contribution": 0.46,
+          "chg_5d": -22.43,
+          "unit": "%"
+        },
+        {
+          "series": "BRENT",
+          "contribution": -0.06,
+          "chg_5d": -2.17,
+          "unit": "%"
+        }
+      ]
+    },
+    "REALTY": {
+      "macro": -0.34,
+      "momentum": -1.18,
+      "index": "NIFTY_REALTY",
+      "index_vs_nifty_20d": -3.54,
+      "drivers": [
+        {
+          "series": "US10Y",
+          "contribution": -0.34,
+          "chg_5d": 5.7,
+          "unit": "bp"
+        }
+      ]
+    },
+    "CAPITAL_GOODS": {
+      "macro": -0.32,
+      "momentum": 0.0,
+      "index": null,
+      "index_vs_nifty_20d": null,
+      "drivers": [
+        {
+          "series": "US10Y",
+          "contribution": -0.17,
+          "chg_5d": 5.7,
+          "unit": "bp"
+        },
+        {
+          "series": "COPPER",
+          "contribution": -0.15,
+          "chg_5d": 1.8,
+          "unit": "%"
+        }
+      ]
+    },
+    "OIL_UPSTREAM": {
+      "macro": -0.28,
+      "momentum": 0.03,
+      "index": "NIFTY_ENERGY",
+      "index_vs_nifty_20d": 0.1,
+      "drivers": [
+        {
+          "series": "BRENT",
+          "contribution": -0.28,
+          "chg_5d": -2.17,
+          "unit": "%"
+        }
+      ]
+    },
+    "OMC": {
+      "macro": 0.28,
+      "momentum": 0.03,
+      "index": "NIFTY_ENERGY",
+      "index_vs_nifty_20d": 0.1,
+      "drivers": [
+        {
+          "series": "BRENT",
+          "contribution": 0.28,
+          "chg_5d": -2.17,
+          "unit": "%"
+        }
+      ]
+    },
+    "TYRES": {
+      "macro": 0.22,
+      "momentum": -0.04,
+      "index": "NIFTY_AUTO",
+      "index_vs_nifty_20d": -0.12,
+      "drivers": [
+        {
+          "series": "BRENT",
+          "contribution": 0.22,
+          "chg_5d": -2.17,
+          "unit": "%"
+        }
+      ]
+    },
+    "PAINTS_CHEMICALS": {
+      "macro": 0.22,
+      "momentum": 0.0,
+      "index": null,
+      "index_vs_nifty_20d": null,
+      "drivers": [
+        {
+          "series": "BRENT",
+          "contribution": 0.22,
+          "chg_5d": -2.17,
+          "unit": "%"
+        }
+      ]
+    },
+    "INSURANCE": {
+      "macro": -0.17,
+      "momentum": 0.0,
+      "index": null,
+      "index_vs_nifty_20d": null,
+      "drivers": [
+        {
+          "series": "US10Y",
+          "contribution": -0.17,
+          "chg_5d": 5.7,
+          "unit": "bp"
+        }
+      ]
+    },
+    "INFRA_LOGISTICS": {
+      "macro": -0.17,
+      "momentum": 0.0,
+      "index": null,
+      "index_vs_nifty_20d": null,
+      "drivers": [
+        {
+          "series": "US10Y",
+          "contribution": -0.17,
+          "chg_5d": 5.7,
+          "unit": "bp"
+        }
+      ]
+    },
+    "CONSUMER": {
+      "macro": -0.15,
+      "momentum": 0.0,
+      "index": null,
+      "index_vs_nifty_20d": null,
+      "drivers": [
+        {
+          "series": "US10Y",
+          "contribution": -0.23,
+          "chg_5d": 5.7,
+          "unit": "bp"
+        },
+        {
+          "series": "NASDAQ",
+          "contribution": 0.08,
+          "chg_5d": 0.81,
+          "unit": "%"
+        }
+      ]
+    },
+    "PSU_BANKS": {
+      "macro": 0.14,
+      "momentum": -0.28,
+      "index": "NIFTY_PSU_BANK",
+      "index_vs_nifty_20d": -0.84,
+      "drivers": [
+        {
+          "series": "INDIA_VIX",
+          "contribution": 0.42,
+          "chg_5d": -10.59,
+          "unit": "%"
+        },
+        {
+          "series": "US10Y",
+          "contribution": -0.28,
+          "chg_5d": 5.7,
+          "unit": "bp"
+        }
+      ]
+    },
+    "NBFC": {
+      "macro": -0.14,
+      "momentum": 0.48,
+      "index": "BANKNIFTY",
+      "index_vs_nifty_20d": 1.45,
+      "drivers": [
+        {
+          "series": "US10Y",
+          "contribution": -0.4,
+          "chg_5d": 5.7,
+          "unit": "bp"
+        },
+        {
+          "series": "INDIA_VIX",
+          "contribution": 0.26,
+          "chg_5d": -10.59,
+          "unit": "%"
+        }
+      ]
+    },
+    "POWER": {
+      "macro": 0.14,
+      "momentum": 0.03,
+      "index": "NIFTY_ENERGY",
+      "index_vs_nifty_20d": 0.1,
+      "drivers": [
+        {
+          "series": "NAT_GAS",
+          "contribution": 0.31,
+          "chg_5d": -22.43,
+          "unit": "%"
+        },
+        {
+          "series": "US10Y",
+          "contribution": -0.17,
+          "chg_5d": 5.7,
+          "unit": "bp"
+        }
+      ]
+    },
+    "AVIATION": {
+      "macro": -0.13,
+      "momentum": 0.0,
+      "index": null,
+      "index_vs_nifty_20d": null,
+      "drivers": [
+        {
+          "series": "USDINR",
+          "contribution": -0.41,
+          "chg_5d": 0.59,
+          "unit": "%"
+        },
+        {
+          "series": "BRENT",
+          "contribution": 0.28,
+          "chg_5d": -2.17,
+          "unit": "%"
+        }
+      ]
+    },
+    "AUTO": {
+      "macro": 0.11,
+      "momentum": -0.04,
+      "index": "NIFTY_AUTO",
+      "index_vs_nifty_20d": -0.12,
+      "drivers": [
+        {
+          "series": "BRENT",
+          "contribution": 0.11,
+          "chg_5d": -2.17,
+          "unit": "%"
+        }
+      ]
+    },
+    "FMCG": {
+      "macro": 0.08,
+      "momentum": -0.63,
+      "index": "NIFTY_FMCG",
+      "index_vs_nifty_20d": -1.9,
+      "drivers": [
+        {
+          "series": "BRENT",
+          "contribution": 0.08,
+          "chg_5d": -2.17,
+          "unit": "%"
+        }
+      ]
+    },
+    "BANKS": {
+      "macro": -0.07,
+      "momentum": 0.48,
+      "index": "BANKNIFTY",
+      "index_vs_nifty_20d": 1.45,
+      "drivers": [
+        {
+          "series": "INDIA_VIX",
+          "contribution": 0.42,
+          "chg_5d": -10.59,
+          "unit": "%"
+        },
+        {
+          "series": "US10Y",
+          "contribution": -0.28,
+          "chg_5d": 5.7,
+          "unit": "bp"
+        }
+      ]
+    },
+    "HEALTHCARE": {
+      "macro": 0,
+      "momentum": 3.0,
+      "index": "NIFTY_PHARMA",
+      "index_vs_nifty_20d": 10.53,
+      "drivers": []
+    },
+    "TELECOM": {
+      "macro": 0,
+      "momentum": 0.0,
+      "index": null,
+      "index_vs_nifty_20d": null,
+      "drivers": []
+    }
+  },
+  "shortlist": [
+    {
+      "symbol": "YESBANK",
+      "sector": "BANKS",
+      "score": 8.42,
+      "agree": 4,
+      "active": 4,
+      "pos_today": 3.0,
+      "pos_5d": 3.0,
+      "macro": -0.07,
+      "momentum": 0.48,
+      "rel_str": 3.0,
+      "fut_close": 21.16,
+      "price_chg_pct": 7.52,
+      "oi_chg_pct": 5.2,
+      "buildup": "Long Buildup",
+      "pcr": 0.68,
+      "price_5d_pct": 13.34,
+      "oi_5d_pct": 14.22,
+      "in_ban": false,
+      "reasons": "Long Buildup today (price +7.5%, OI +5.2%); 5 sessions: price +13.3%, OI +14.2%; BANKS tailwind: INDIA_VIX -10.6% in 5d; BANKNIFTY beating Nifty by 1.4% (20d); Outperforming Nifty by 15.1%; PCR 0.68",
+      "list": "BULLISH"
+    },
+    {
+      "symbol": "INOXWIND",
+      "sector": "POWER",
+      "score": 5.4,
+      "agree": 3,
+      "active": 3,
+      "pos_today": 1.5,
+      "pos_5d": 1.5,
+      "macro": 0.14,
+      "momentum": 0.03,
+      "rel_str": 3.0,
+      "fut_close": 53.95,
+      "price_chg_pct": 1.75,
+      "oi_chg_pct": -21.18,
+      "buildup": "Short Covering",
+      "pcr": 0.6,
+      "price_5d_pct": 9.81,
+      "oi_5d_pct": -46.59,
+      "in_ban": false,
+      "reasons": "Short Covering today (price +1.8%, OI -21.2%); 5 sessions: price +9.8%, OI -46.6%; POWER tailwind: NAT_GAS -22.4% in 5d; Outperforming Nifty by 11.6%; PCR 0.60",
+      "list": "BULLISH"
+    },
+    {
+      "symbol": "DIVISLAB",
+      "sector": "PHARMA",
+      "score": 3.91,
+      "agree": 4,
+      "active": 4,
+      "pos_today": 0.0,
+      "pos_5d": 0.75,
+      "macro": 0.48,
+      "momentum": 3.0,
+      "rel_str": 1.57,
+      "fut_close": 12938.0,
+      "price_chg_pct": -0.05,
+      "oi_chg_pct": -0.12,
+      "buildup": "Neutral",
+      "pcr": 0.79,
+      "price_5d_pct": 1.38,
+      "oi_5d_pct": 3.68,
+      "in_ban": false,
+      "reasons": "5 sessions: price +1.4%, OI +3.7%; PHARMA tailwind: USDINR +0.6% in 5d; NIFTY_PHARMA beating Nifty by 10.5% (20d); Outperforming Nifty by 3.1%; PCR 0.79",
+      "list": "BULLISH"
+    },
+    {
+      "symbol": "LAURUSLABS",
+      "sector": "PHARMA",
+      "score": 3.76,
+      "agree": 4,
+      "active": 5,
+      "pos_today": -0.8,
+      "pos_5d": 0.65,
+      "macro": 0.48,
+      "momentum": 3.0,
+      "rel_str": 2.57,
+      "fut_close": 2827.1,
+      "price_chg_pct": -3.05,
+      "oi_chg_pct": -3.36,
+      "buildup": "Long Unwinding",
+      "pcr": 0.74,
+      "price_5d_pct": 3.39,
+      "oi_5d_pct": -4.5,
+      "in_ban": false,
+      "reasons": "Long Unwinding today (price -3.0%, OI -3.4%); 5 sessions: price +3.4%, OI -4.5%; PHARMA tailwind: USDINR +0.6% in 5d; NIFTY_PHARMA beating Nifty by 10.5% (20d); Outperforming Nifty by 5.1%; PCR 0.74",
+      "list": "BULLISH"
+    },
+    {
+      "symbol": "VMM",
+      "sector": "UNMAPPED",
+      "score": 3.03,
+      "agree": 3,
+      "active": 3,
+      "pos_today": 0.72,
+      "pos_5d": 0.66,
+      "macro": 0.0,
+      "momentum": 0.0,
+      "rel_str": 2.21,
+      "fut_close": 85.45,
+      "price_chg_pct": 2.7,
+      "oi_chg_pct": -3.03,
+      "buildup": "Short Covering",
+      "pcr": 0.73,
+      "price_5d_pct": 2.67,
+      "oi_5d_pct": -5.8,
+      "in_ban": false,
+      "reasons": "Short Covering today (price +2.7%, OI -3.0%); 5 sessions: price +2.7%, OI -5.8%; Outperforming Nifty by 4.4%; PCR 0.73",
+      "list": "BULLISH"
+    },
+    {
+      "symbol": "SONACOMS",
+      "sector": "AUTO",
+      "score": 2.91,
+      "agree": 3,
+      "active": 3,
+      "pos_today": 0.98,
+      "pos_5d": 0.78,
+      "macro": 0.11,
+      "momentum": -0.04,
+      "rel_str": 1.4,
+      "fut_close": 1002.25,
+      "price_chg_pct": 3.1,
+      "oi_chg_pct": -5.0,
+      "buildup": "Short Covering",
+      "pcr": 1.02,
+      "price_5d_pct": 1.05,
+      "oi_5d_pct": 5.23,
+      "in_ban": false,
+      "reasons": "Short Covering today (price +3.1%, OI -5.0%); 5 sessions: price +1.0%, OI +5.2%; Outperforming Nifty by 2.8%; PCR 1.02",
+      "list": "BULLISH"
+    },
+    {
+      "symbol": "FORTIS",
+      "sector": "HEALTHCARE",
+      "score": 2.68,
+      "agree": 3,
+      "active": 3,
+      "pos_today": 0.25,
+      "pos_5d": 0.0,
+      "macro": 0.0,
+      "momentum": 3.0,
+      "rel_str": 1.23,
+      "fut_close": 912.5,
+      "price_chg_pct": 0.8,
+      "oi_chg_pct": -1.29,
+      "buildup": "Short Covering",
+      "pcr": 0.61,
+      "price_5d_pct": 0.71,
+      "oi_5d_pct": -1.74,
+      "in_ban": false,
+      "reasons": "Short Covering today (price +0.8%, OI -1.3%); 5 sessions: price +0.7%, OI -1.7%; NIFTY_PHARMA beating Nifty by 10.5% (20d); Outperforming Nifty by 2.5%; PCR 0.61",
+      "list": "BULLISH"
+    },
+    {
+      "symbol": "SYRMA",
+      "sector": "UNMAPPED",
+      "score": -7.24,
+      "agree": 3,
+      "active": 3,
+      "pos_today": -3.0,
+      "pos_5d": -2.98,
+      "macro": 0.0,
+      "momentum": 0.0,
+      "rel_str": -1.68,
+      "fut_close": 1612.8,
+      "price_chg_pct": -4.3,
+      "oi_chg_pct": 13.07,
+      "buildup": "Short Buildup",
+      "pcr": 1.04,
+      "price_5d_pct": -5.11,
+      "oi_5d_pct": 15.65,
+      "in_ban": false,
+      "reasons": "Short Buildup today (price -4.3%, OI +13.1%); 5 sessions: price -5.1%, OI +15.6%; Underperforming Nifty by 3.4%; PCR 1.04",
+      "list": "BEARISH"
+    },
+    {
+      "symbol": "MCX",
+      "sector": "CAPITAL_MARKETS",
+      "score": -7.0,
+      "agree": 4,
+      "active": 4,
+      "pos_today": -1.51,
+      "pos_5d": -2.8,
+      "macro": -0.59,
+      "momentum": 0.0,
+      "rel_str": -2.8,
+      "fut_close": 3828.4,
+      "price_chg_pct": -2.8,
+      "oi_chg_pct": 3.26,
+      "buildup": "Short Buildup",
+      "pcr": 0.6,
+      "price_5d_pct": -7.36,
+      "oi_5d_pct": 9.55,
+      "in_ban": false,
+      "reasons": "Short Buildup today (price -2.8%, OI +3.3%); 5 sessions: price -7.4%, OI +9.6%; CAPITAL_MARKETS headwind: NIFTY -1.5% in 5d; Underperforming Nifty by 5.6%; PCR 0.60",
+      "list": "BEARISH"
+    },
+    {
+      "symbol": "BOSCHLTD",
+      "sector": "AUTO",
+      "score": -6.85,
+      "agree": 3,
+      "active": 3,
+      "pos_today": -1.69,
+      "pos_5d": -3.0,
+      "macro": 0.11,
+      "momentum": -0.04,
+      "rel_str": -3.0,
+      "fut_close": 2770.0,
+      "price_chg_pct": -3.32,
+      "oi_chg_pct": 3.43,
+      "buildup": "Short Buildup",
+      "pcr": 0.71,
+      "price_5d_pct": -95.24,
+      "oi_5d_pct": 2255.65,
+      "in_ban": false,
+      "reasons": "Short Buildup today (price -3.3%, OI +3.4%); 5 sessions: price -95.2%, OI +2255.7%; Underperforming Nifty by 93.5%; PCR 0.71",
+      "list": "BEARISH"
+    },
+    {
+      "symbol": "SBICARD",
+      "sector": "NBFC",
+      "score": -6.3,
+      "agree": 3,
+      "active": 4,
+      "pos_today": -2.2,
+      "pos_5d": -2.98,
+      "macro": -0.14,
+      "momentum": 0.48,
+      "rel_str": -1.62,
+      "fut_close": 529.45,
+      "price_chg_pct": -1.55,
+      "oi_chg_pct": 12.53,
+      "buildup": "Short Buildup",
+      "pcr": 0.49,
+      "price_5d_pct": -4.99,
+      "oi_5d_pct": 16.04,
+      "in_ban": false,
+      "reasons": "Short Buildup today (price -1.6%, OI +12.5%); 5 sessions: price -5.0%, OI +16.0%; NBFC headwind: US10Y +5.7bp in 5d; BANKNIFTY beating Nifty by 1.4% (20d); Underperforming Nifty by 3.2%; PCR 0.49",
+      "list": "BEARISH"
+    },
+    {
+      "symbol": "NAUKRI",
+      "sector": "CONSUMER",
+      "score": -5.81,
+      "agree": 3,
+      "active": 3,
+      "pos_today": -1.29,
+      "pos_5d": -2.15,
+      "macro": -0.15,
+      "momentum": 0.0,
+      "rel_str": -2.97,
+      "fut_close": 1146.7,
+      "price_chg_pct": -3.46,
+      "oi_chg_pct": 1.91,
+      "buildup": "Short Buildup",
+      "pcr": 0.66,
+      "price_5d_pct": -7.69,
+      "oi_5d_pct": 5.4,
+      "in_ban": false,
+      "reasons": "Short Buildup today (price -3.5%, OI +1.9%); 5 sessions: price -7.7%, OI +5.4%; Underperforming Nifty by 5.9%; PCR 0.66",
+      "list": "BEARISH"
+    },
+    {
+      "symbol": "ASHOKLEY",
+      "sector": "AUTO",
+      "score": -5.77,
+      "agree": 3,
+      "active": 3,
+      "pos_today": -1.13,
+      "pos_5d": -3.0,
+      "macro": 0.11,
+      "momentum": -0.04,
+      "rel_str": -2.32,
+      "fut_close": 138.29,
+      "price_chg_pct": -1.52,
+      "oi_chg_pct": 3.34,
+      "buildup": "Short Buildup",
+      "pcr": 0.59,
+      "price_5d_pct": -6.38,
+      "oi_5d_pct": 14.85,
+      "in_ban": false,
+      "reasons": "Short Buildup today (price -1.5%, OI +3.3%); 5 sessions: price -6.4%, OI +14.8%; Underperforming Nifty by 4.6%; PCR 0.59",
+      "list": "BEARISH"
+    },
+    {
+      "symbol": "JUBLFOOD",
+      "sector": "CONSUMER",
+      "score": -5.2,
+      "agree": 3,
+      "active": 3,
+      "pos_today": -0.92,
+      "pos_5d": -2.75,
+      "macro": -0.15,
+      "momentum": 0.0,
+      "rel_str": -1.83,
+      "fut_close": 410.6,
+      "price_chg_pct": -0.89,
+      "oi_chg_pct": 3.83,
+      "buildup": "Short Buildup",
+      "pcr": 0.65,
+      "price_5d_pct": -5.41,
+      "oi_5d_pct": 12.6,
+      "in_ban": false,
+      "reasons": "Short Buildup today (price -0.9%, OI +3.8%); 5 sessions: price -5.4%, OI +12.6%; Underperforming Nifty by 3.7%; PCR 0.65",
+      "list": "BEARISH"
+    }
+  ],
+  "ban_list": [
+    "AMBUJACEM",
+    "BANDHANBNK",
+    "KAYNES",
+    "MANAPPURAM",
+    "SAIL"
+  ]
+}

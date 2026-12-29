@@ -1,4 +1,4 @@
-# Scorecard — data up to 2026-12-24
+# Scorecard — data up to 2026-12-28
 
 How to read: **hit rate** = % of calls that moved the right way. **avg_ret** = average move in the call's direction. **alpha** = that move minus Nifty's. A real edge shows up as the SHORTLIST beating the BASELINE, and high-score calls beating low-score ones, consistently over months.
 
@@ -8,14 +8,14 @@ Caution: the same stock often appears on several days in a row, so its outcomes 
 
 | group | n | hit_rate_% | avg_ret_% | ±_stderr | avg_alpha_% |
 |---|---|---|---|---|---|
-| SHORTLIST (all) | 57 | 49.1 | -0.3 | 0.52 | -0.33 |
-| BASELINE (raw buildups) | 56 | 50.0 | 0.49 | 0.55 | 0.49 |
-|   BULLISH | 28 | 35.7 | -1.3 | 0.7 | -0.02 |
-|   BEARISH | 28 | 60.7 | 0.58 | 0.74 | -0.71 |
-|   DIVERGENCE | 1 | 100.0 | 3.02 |  | 1.6 |
-|   high score | 6 | 50.0 | -0.6 | 0.99 | -0.63 |
-|   mid score | 16 | 37.5 | -0.75 | 0.79 | -0.24 |
-|   low score | 35 | 54.3 | -0.05 | 0.75 | -0.32 |
+| SHORTLIST (all) | 72 | 45.8 | -0.52 | 0.48 | -0.56 |
+| BASELINE (raw buildups) | 70 | 50.0 | -0.9 | 1.45 | -0.9 |
+|   BULLISH | 35 | 28.6 | -1.87 | 0.62 | -0.57 |
+|   BEARISH | 35 | 60.0 | 0.67 | 0.69 | -0.62 |
+|   DIVERGENCE | 2 | 100.0 | 2.02 | 1.0 | 0.65 |
+|   high score | 7 | 71.4 | 1.56 | 1.21 | 0.92 |
+|   mid score | 23 | 26.1 | -1.62 | 0.64 | -0.85 |
+|   low score | 42 | 52.4 | -0.27 | 0.69 | -0.65 |
 
 ## 10-session outcomes
 
